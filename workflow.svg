@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" width="1200" height="730" role="img" aria-labelledby="title desc">
+<title id="title">WebhookRelay delivery workflow</title>
+<desc id="desc">An event is inserted into SQLite with a unique key, selected by a worker when due, sent to a receiver, and either marked delivered, scheduled for retry, or marked failed. A retry returns to the durable queue.</desc>
+<defs>
+ <radialGradient id="bg" cx="50%" cy="44%" r="76%"><stop stop-color="#252343"/><stop offset="1" stop-color="#0c101c"/></radialGradient>
+ <linearGradient id="station" x2="0" y2="1"><stop stop-color="#303454"/><stop offset="1" stop-color="#15192b"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#8593b8" opacity=".12"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#83d6ed"/></marker>
+ <marker id="retryArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#f5be76"/></marker>
+</defs>
+<rect width="1200" height="730" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="730" rx="24" fill="url(#dots)"/>
+<g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+ <text x="56" y="54" fill="#97aac4" font-size="14" letter-spacing="3">WEBHOOKRELAY / SYSTEM MAP</text>
+ <text x="56" y="110" fill="#eef5ff" font-size="46" font-weight="700" letter-spacing="-1.5">Reliable event delivery.</text>
+ <text x="56" y="145" fill="#aab9d0" font-size="18">A durable queue separates accepting an event from attempting a delivery.</text>
+ <g fill="none" stroke="#7c8cbd" stroke-width="1" opacity=".18"><ellipse cx="600" cy="343" rx="505" ry="180"/><ellipse cx="600" cy="343" rx="450" ry="128"/></g>
+ <g fill="none" stroke="#83d6ed" stroke-width="2.5" marker-end="url(#arrow)">
+  <path d="M198 312 Q253 218 308 240"/><path d="M440 239 Q600 178 760 239"/><path d="M892 240 Q947 218 1002 312"/>
+ </g>
+ <path d="M1018 385 C920 510 560 515 384 321" fill="none" stroke="#f5be76" stroke-width="2.5" stroke-dasharray="7 7" marker-end="url(#retryArrow)"/>
+ <circle cx="260" cy="249" r="5" fill="#a5f0ff"/><circle cx="600" cy="208" r="5" fill="#a5f0ff"/><circle cx="945" cy="248" r="5" fill="#a5f0ff"/>
+ <g fill="url(#station)" stroke="#7f9dbb" stroke-width="1.5">
+  <circle cx="135" cy="352" r="68"/><circle cx="374" cy="257" r="68"/><circle cx="826" cy="257" r="68"/><circle cx="1065" cy="352" r="68"/>
+ </g>
+ <g fill="none" stroke="#8bddef" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M111 335h48v34h-48z M111 335l24 18 24-18"/>
+  <ellipse cx="374" cy="239" rx="25" ry="10"/><path d="M349 239v35c0 5.5 11.2 10 25 10s25-4.5 25-10v-35M349 257c0 5.5 11.2 10 25 10s25-4.5 25-10"/>
+  <circle cx="826" cy="257" r="14"/><path d="M826 230v13m0 28v13m27-27h-13m-28 0h-13m8-19 9 9m20 20 9 9m0-28-9 9m-20 20-9 9"/>
+  <rect x="1040" y="329" width="50" height="46" rx="8"/><path d="M1040 344h50m-40 14 10 9 19-18"/>
+ </g>
+ <g fill="#f0f4fc" text-anchor="middle" font-size="20" font-weight="700">
+  <text x="135" y="446">01 / Event</text><text x="374" y="351">02 / SQLite</text><text x="826" y="351">03 / Worker</text><text x="1065" y="446">04 / Receiver</text>
+ </g>
+ <g fill="#aab9d0" text-anchor="middle" font-size="14">
+  <text x="135" y="468">Unique event key</text><text x="374" y="373">Persist &amp; deduplicate</text><text x="826" y="373">Pick due events</text><text x="1065" y="468">Accept or reject</text>
+ </g>
+ <g font-size="12" fill="#96a9c4" text-anchor="middle" letter-spacing="1">
+  <text x="258" y="215">ENQUEUE</text><text x="600" y="181">DUE FOR DELIVERY</text><text x="943" y="215">HTTP POST</text>
+ </g>
+ <g text-anchor="middle">
+  <text x="600" y="310" font-weight="700" font-size="17" fill="#eef5ff">Delivery policy</text>
+  <text x="600" y="334" font-size="13" fill="#aab9d0">Bounded exponential backoff</text>
+  <text x="600" y="353" font-size="13" fill="#aab9d0">Adaptive: Retry-After + jitter</text>
+ </g>
+ <rect x="471" y="491" width="365" height="34" rx="17" fill="#302638" stroke="#a57d52"/>
+ <text x="653.5" y="513" text-anchor="middle" font-size="14" fill="#f5be76">Retryable failure / schedule next attempt</text>
+ <path d="M56 555H1144" stroke="#7683a5" opacity=".32"/>
+ <g font-size="14" font-weight="700">
+ <circle cx="64" cy="590" r="5" fill="#86d7bf"/><text x="80" y="595" fill="#86d7bf">DELIVERED</text>
+ <circle cx="454" cy="590" r="5" fill="#f5be76"/><text x="470" y="595" fill="#f5be76">RETRY SCHEDULED</text>
+ <circle cx="850" cy="590" r="5" fill="#f395a0"/><text x="866" y="595" fill="#f395a0">FAILED</text>
+ </g>
+ <g fill="#b7c4d9" font-size="15">
+ <text x="56" y="626">2xx response; update stored status.</text><text x="56" y="650">Receiver dedupes repeated event keys.</text>
+ <text x="446" y="626">429, 5xx or transport failure;</text><text x="446" y="650">persist the next attempt time.</text>
+ <text x="842" y="626">Permanent error or exhausted budget;</text><text x="842" y="650">record final failure and history.</text>
+ </g>
+ <text x="56" y="700" fill="#8495af" font-size="12" letter-spacing=".4">Architecture illustration / at-least-once semantics / single-worker demonstration</text>
+</g>
+</svg>

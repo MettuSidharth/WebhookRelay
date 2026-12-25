@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 20261223,
+    "baseline_delivered": 190,
+    "adaptive_delivered": 335,
+    "baseline_attempts": 1540,
+    "adaptive_attempts": 1290,
+    "baseline_peak_retry_per_s": 309,
+    "adaptive_peak_retry_per_s": 237
+  },
+  {
+    "seed": 20261224,
+    "baseline_delivered": 190,
+    "adaptive_delivered": 335,
+    "baseline_attempts": 1540,
+    "adaptive_attempts": 1290,
+    "baseline_peak_retry_per_s": 306,
+    "adaptive_peak_retry_per_s": 232
+  },
+  {
+    "seed": 20261225,
+    "baseline_delivered": 190,
+    "adaptive_delivered": 335,
+    "baseline_attempts": 1540,
+    "adaptive_attempts": 1290,
+    "baseline_peak_retry_per_s": 298,
+    "adaptive_peak_retry_per_s": 232
+  },
+  {
+    "seed": 20261226,
+    "baseline_delivered": 190,
+    "adaptive_delivered": 335,
+    "baseline_attempts": 1540,
+    "adaptive_attempts": 1290,
+    "baseline_peak_retry_per_s": 294,
+    "adaptive_peak_retry_per_s": 239
+  },
+  {
+    "seed": 20261227,
+    "baseline_delivered": 190,
+    "adaptive_delivered": 335,
+    "baseline_attempts": 1540,
+    "adaptive_attempts": 1290,
+    "baseline_peak_retry_per_s": 311,
+    "adaptive_peak_retry_per_s": 242
+  }
+]

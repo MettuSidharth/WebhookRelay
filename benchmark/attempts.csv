@@ -1,0 +1,2831 @@
+policy,time_s,key,attempt,result,status,next_attempt
+baseline,0.0,outage_hint-025,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-113,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-092,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-130,1,HTTP 200,delivered,
+baseline,0.0,outage_hint-016,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-117,1,HTTP 200,delivered,
+baseline,0.0,timeout_after_apply-004,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-110,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-112,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-091,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-029,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-098,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-164,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-106,1,HTTP 429,pending,1.0
+baseline,0.0,healthy-044,1,HTTP 200,delivered,
+baseline,0.0,outage_hint-091,1,HTTP 503,pending,1.0
+baseline,0.0,healthy-022,1,HTTP 200,delivered,
+baseline,0.0,timeout_after_apply-041,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-144,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_400-019,1,HTTP 400,dead,
+baseline,0.0,malformed_hint-020,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-109,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-073,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-145,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-158,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-057,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-057,1,HTTP 429,pending,1.0
+baseline,0.0,long_retry_hint-010,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-154,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-026,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-047,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-011,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-146,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-066,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-089,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-111,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-170,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-054,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-092,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-000,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-019,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-020,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_400-012,1,HTTP 400,dead,
+baseline,0.0,permanent_503-009,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-059,1,HTTP 503,pending,1.0
+baseline,0.0,timeout_after_apply-052,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,timeout_after_apply-048,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-078,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-046,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-002,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-006,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-122,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-085,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-105,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-051,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_503-010,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-021,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-041,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-043,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-095,1,HTTP 503,pending,1.0
+baseline,0.0,timeout_after_apply-012,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,malformed_hint-005,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,permanent_400-001,1,HTTP 400,dead,
+baseline,0.0,rate_burst-077,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-022,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-056,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-042,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-028,1,HTTP 503,pending,1.0
+baseline,0.0,long_retry_hint-002,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-045,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-005,1,HTTP 503,pending,1.0
+baseline,0.0,malformed_hint-039,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-149,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-008,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-069,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-166,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_503-002,1,HTTP 503,pending,1.0
+baseline,0.0,healthy-009,1,HTTP 200,delivered,
+baseline,0.0,timeout_after_apply-038,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-038,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-067,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_503-013,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-031,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-021,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-169,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-103,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-071,1,HTTP 503,pending,1.0
+baseline,0.0,healthy-048,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-074,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-118,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-059,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-162,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-070,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_503-024,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-024,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-151,1,HTTP 429,pending,1.0
+baseline,0.0,long_retry_hint-011,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-055,1,HTTP 429,pending,1.0
+baseline,0.0,long_retry_hint-003,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-063,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-161,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-035,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-028,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-028,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-141,1,HTTP 429,pending,1.0
+baseline,0.0,healthy-017,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-069,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-066,1,HTTP 503,pending,1.0
+baseline,0.0,timeout_after_apply-015,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-129,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-061,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_503-017,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-096,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-152,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-076,1,HTTP 429,pending,1.0
+baseline,0.0,malformed_hint-026,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-034,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-036,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-099,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-041,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-108,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-114,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-024,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_400-023,1,HTTP 400,dead,
+baseline,0.0,rate_burst-027,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-099,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-121,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-014,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-159,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-081,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-029,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-008,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-030,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-163,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-178,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-115,1,HTTP 429,pending,1.0
+baseline,0.0,healthy-036,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-157,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-120,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-116,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-040,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-031,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-155,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-002,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-119,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-174,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-093,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-071,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-128,1,HTTP 429,pending,1.0
+baseline,0.0,malformed_hint-035,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-065,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-067,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-068,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-001,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-072,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_400-025,1,HTTP 400,dead,
+baseline,0.0,malformed_hint-030,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,permanent_400-004,1,HTTP 400,dead,
+baseline,0.0,rate_burst-058,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-172,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-073,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-140,1,HTTP 429,pending,1.0
+baseline,0.0,malformed_hint-019,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,permanent_400-026,1,HTTP 400,dead,
+baseline,0.0,rate_burst-136,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-052,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-082,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-062,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-033,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-051,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-087,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-086,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-030,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-088,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-139,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-003,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-173,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-037,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-082,1,HTTP 503,pending,1.0
+baseline,0.0,healthy-018,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-009,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-177,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-135,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-025,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-044,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-150,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-016,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-137,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-035,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-044,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-011,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-005,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-004,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-064,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-089,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-179,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-171,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-138,1,HTTP 429,pending,1.0
+baseline,0.0,healthy-003,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-143,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-083,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-009,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,permanent_503-019,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-133,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-094,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-015,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-026,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-018,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-167,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-168,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-032,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-085,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-042,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-131,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-100,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-026,1,HTTP 503,pending,1.0
+baseline,0.0,outage_hint-072,1,HTTP 503,pending,1.0
+baseline,0.0,malformed_hint-017,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,healthy-016,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-147,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-125,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-097,1,HTTP 429,pending,1.0
+baseline,0.0,malformed_hint-032,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-087,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-095,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-049,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_503-005,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-017,1,HTTP 429,pending,1.0
+baseline,0.0,long_retry_hint-009,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-017,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,outage_hint-013,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-050,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-044,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-007,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-090,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-010,1,HTTP 429,pending,1.0
+baseline,0.0,outage_hint-043,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-063,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-006,1,HTTP 429,pending,1.0
+baseline,0.0,healthy-019,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-102,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_400-020,1,HTTP 400,dead,
+baseline,0.0,outage_hint-047,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-060,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-014,1,HTTP 429,pending,1.0
+baseline,0.0,healthy-005,1,HTTP 200,delivered,
+baseline,0.0,rate_burst-160,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-156,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-031,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-123,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-013,1,HTTP 429,pending,1.0
+baseline,0.0,malformed_hint-007,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-053,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-142,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-036,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,rate_burst-148,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-126,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-101,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-012,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-175,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-165,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-022,1,HTTP 429,pending,1.0
+baseline,0.0,malformed_hint-006,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-023,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-132,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-080,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-075,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-107,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-153,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-079,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-084,1,HTTP 429,pending,1.0
+baseline,0.0,malformed_hint-016,1,HTTP 503 (invalid header),pending,1.0
+baseline,0.0,rate_burst-127,1,HTTP 429,pending,1.0
+baseline,0.0,long_retry_hint-006,1,HTTP 429,pending,1.0
+baseline,0.0,timeout_after_apply-010,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,permanent_503-000,1,HTTP 503,pending,1.0
+baseline,0.0,rate_burst-039,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_400-024,1,HTTP 400,dead,
+baseline,0.0,rate_burst-048,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-124,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-176,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_400-015,1,HTTP 400,dead,
+baseline,0.0,rate_burst-134,1,HTTP 429,pending,1.0
+baseline,0.0,rate_burst-104,1,HTTP 429,pending,1.0
+baseline,0.0,permanent_503-011,1,HTTP 503,pending,1.0
+baseline,0.0,permanent_400-018,1,HTTP 400,dead,
+baseline,0.0,outage_hint-045,1,HTTP 503,pending,1.0
+baseline,0.0,timeout_after_apply-005,1,Timeout after receiver applied,pending,1.0
+baseline,0.0,outage_hint-097,1,HTTP 503,pending,1.0
+baseline,1.0,healthy-026,1,HTTP 200,delivered,
+baseline,1.0,outage_hint-025,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-016,2,HTTP 503,pending,3.0
+baseline,1.0,timeout_after_apply-004,2,HTTP 200 (already applied),delivered,
+baseline,1.0,timeout_after_apply-037,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,healthy-013,1,HTTP 200,delivered,
+baseline,1.0,permanent_400-021,1,HTTP 400,dead,
+baseline,1.0,outage_hint-032,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-106,2,HTTP 200,delivered,
+baseline,1.0,outage_hint-039,1,HTTP 503,pending,2.0
+baseline,1.0,permanent_400-013,1,HTTP 400,dead,
+baseline,1.0,outage_hint-091,2,HTTP 503,pending,3.0
+baseline,1.0,timeout_after_apply-041,2,HTTP 200 (already applied),delivered,
+baseline,1.0,outage_hint-094,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-144,2,HTTP 200,delivered,
+baseline,1.0,malformed_hint-020,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,timeout_after_apply-046,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-109,2,HTTP 200,delivered,
+baseline,1.0,timeout_after_apply-021,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-073,2,HTTP 200,delivered,
+baseline,1.0,rate_burst-145,2,HTTP 200,delivered,
+baseline,1.0,rate_burst-158,2,HTTP 200,delivered,
+baseline,1.0,outage_hint-057,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-057,2,HTTP 200,delivered,
+baseline,1.0,healthy-030,1,HTTP 200,delivered,
+baseline,1.0,long_retry_hint-010,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-154,2,HTTP 200,delivered,
+baseline,1.0,timeout_after_apply-026,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-047,2,HTTP 200,delivered,
+baseline,1.0,rate_burst-011,2,HTTP 200,delivered,
+baseline,1.0,rate_burst-146,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-066,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-018,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-089,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-111,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-170,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-054,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-016,1,HTTP 503,pending,2.0
+baseline,1.0,outage_hint-092,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-000,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-019,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-020,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-035,1,HTTP 200,delivered,
+baseline,1.0,permanent_503-009,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-059,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-020,1,HTTP 503,pending,2.0
+baseline,1.0,timeout_after_apply-052,2,HTTP 200 (already applied),delivered,
+baseline,1.0,timeout_after_apply-014,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,timeout_after_apply-048,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-078,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-006,1,HTTP 200,delivered,
+baseline,1.0,healthy-033,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-046,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-002,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-006,2,HTTP 200 (already applied),delivered,
+baseline,1.0,outage_hint-050,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-122,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-085,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-105,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-012,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,healthy-020,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-051,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-010,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-021,2,HTTP 503,pending,3.0
+baseline,1.0,timeout_after_apply-032,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-041,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-043,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-019,1,HTTP 503,pending,2.0
+baseline,1.0,outage_hint-095,2,HTTP 503,pending,3.0
+baseline,1.0,long_retry_hint-014,1,HTTP 429,pending,2.0
+baseline,1.0,timeout_after_apply-012,2,HTTP 200 (already applied),delivered,
+baseline,1.0,malformed_hint-005,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,rate_burst-077,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-024,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,outage_hint-022,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-056,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-033,1,HTTP 503,pending,2.0
+baseline,1.0,outage_hint-042,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-096,1,HTTP 503,pending,2.0
+baseline,1.0,outage_hint-028,2,HTTP 503,pending,3.0
+baseline,1.0,long_retry_hint-002,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-045,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-005,2,HTTP 503,pending,3.0
+baseline,1.0,malformed_hint-034,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,malformed_hint-039,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,rate_burst-149,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-008,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,outage_hint-008,2,HTTP 503,pending,3.0
+baseline,1.0,healthy-031,1,HTTP 200,delivered,
+baseline,1.0,outage_hint-069,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-166,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-002,2,HTTP 503,pending,3.0
+baseline,1.0,healthy-023,1,HTTP 200,delivered,
+baseline,1.0,timeout_after_apply-038,2,HTTP 200 (already applied),delivered,
+baseline,1.0,healthy-029,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-038,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-067,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-046,1,HTTP 503,pending,2.0
+baseline,1.0,permanent_503-013,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-031,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-021,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-169,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-017,1,HTTP 503,pending,2.0
+baseline,1.0,malformed_hint-038,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,rate_burst-103,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-071,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-074,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-118,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-059,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-162,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-000,1,HTTP 429,pending,2.0
+baseline,1.0,rate_burst-070,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-001,1,HTTP 200,delivered,
+baseline,1.0,permanent_503-024,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-024,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-151,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-011,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-055,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-003,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-027,1,HTTP 200,delivered,
+baseline,1.0,outage_hint-063,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-161,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_400-006,1,HTTP 400,dead,
+baseline,1.0,timeout_after_apply-055,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-035,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-028,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-028,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-141,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_400-000,1,HTTP 400,dead,
+baseline,1.0,outage_hint-001,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-069,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-040,1,HTTP 200,delivered,
+baseline,1.0,outage_hint-066,2,HTTP 503,pending,3.0
+baseline,1.0,timeout_after_apply-015,2,HTTP 200 (already applied),delivered,
+baseline,1.0,outage_hint-062,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-129,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-061,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-017,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-048,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-096,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-152,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-076,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-026,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,rate_burst-034,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-036,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-099,2,HTTP 503,pending,3.0
+baseline,1.0,malformed_hint-004,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,outage_hint-041,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-108,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-037,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,outage_hint-037,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-114,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-024,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-027,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-099,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-040,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,outage_hint-065,1,HTTP 503,pending,2.0
+baseline,1.0,healthy-043,1,HTTP 200,delivered,
+baseline,1.0,malformed_hint-002,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,rate_burst-121,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-014,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-159,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_400-009,1,HTTP 400,dead,
+baseline,1.0,permanent_503-007,1,HTTP 503,pending,2.0
+baseline,1.0,permanent_400-028,1,HTTP 400,dead,
+baseline,1.0,rate_burst-081,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-049,1,HTTP 503,pending,2.0
+baseline,1.0,timeout_after_apply-029,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-008,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-030,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-163,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-178,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-115,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-157,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-004,1,HTTP 429,pending,2.0
+baseline,1.0,rate_burst-120,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-116,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-024,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,rate_burst-040,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-031,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-155,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-002,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-088,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-119,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-174,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-025,1,HTTP 200,delivered,
+baseline,1.0,outage_hint-023,1,HTTP 503,pending,2.0
+baseline,1.0,permanent_400-029,1,HTTP 400,dead,
+baseline,1.0,healthy-049,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-093,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-071,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-128,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-035,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,rate_burst-065,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-067,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-068,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-001,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-072,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-030,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,rate_burst-058,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-172,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-073,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-140,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-019,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,timeout_after_apply-050,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,malformed_hint-025,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,rate_burst-136,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-052,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-082,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-062,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-033,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-051,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-087,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-086,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-030,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-088,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-011,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-139,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-003,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-173,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-037,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-082,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-009,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-177,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-038,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-135,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-025,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-044,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-150,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-016,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-137,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-035,2,HTTP 200 (already applied),delivered,
+baseline,1.0,outage_hint-083,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-044,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-011,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-005,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-004,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-012,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-064,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-055,1,HTTP 503,pending,2.0
+baseline,1.0,outage_hint-089,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-179,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-014,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-171,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-138,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-040,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-143,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-083,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-009,2,HTTP 200 (already applied),delivered,
+baseline,1.0,permanent_503-019,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-133,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-094,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-015,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-049,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-026,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-047,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-018,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-167,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-168,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-032,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-085,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-042,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-022,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-131,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-100,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-000,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,outage_hint-026,2,HTTP 503,pending,3.0
+baseline,1.0,malformed_hint-027,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,outage_hint-072,2,HTTP 503,pending,3.0
+baseline,1.0,malformed_hint-017,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,rate_burst-147,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-125,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-007,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-097,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-032,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,permanent_400-008,1,HTTP 400,dead,
+baseline,1.0,rate_burst-087,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-008,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-095,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-049,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-034,1,HTTP 503,pending,2.0
+baseline,1.0,permanent_503-005,2,HTTP 503,pending,3.0
+baseline,1.0,healthy-004,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-017,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-009,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-017,2,HTTP 200 (already applied),delivered,
+baseline,1.0,healthy-042,1,HTTP 200,delivered,
+baseline,1.0,outage_hint-013,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-050,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-044,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-007,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-090,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-010,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-007,1,HTTP 429,pending,2.0
+baseline,1.0,outage_hint-043,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-063,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-006,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-012,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-102,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-047,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-060,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-014,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-032,1,HTTP 200,delivered,
+baseline,1.0,rate_burst-160,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-156,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-031,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_400-022,1,HTTP 400,dead,
+baseline,1.0,rate_burst-123,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-013,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-012,1,HTTP 503,pending,2.0
+baseline,1.0,malformed_hint-007,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,rate_burst-053,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-008,1,HTTP 429,pending,2.0
+baseline,1.0,rate_burst-142,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-029,1,HTTP 503,pending,2.0
+baseline,1.0,timeout_after_apply-036,2,HTTP 200 (already applied),delivered,
+baseline,1.0,rate_burst-148,2,HTTP 429,pending,3.0
+baseline,1.0,outage_hint-056,1,HTTP 503,pending,2.0
+baseline,1.0,rate_burst-126,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-101,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-012,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-175,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-165,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-022,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-006,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,outage_hint-027,1,HTTP 503,pending,2.0
+baseline,1.0,timeout_after_apply-008,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-023,2,HTTP 429,pending,3.0
+baseline,1.0,healthy-000,1,HTTP 200,delivered,
+baseline,1.0,timeout_after_apply-053,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-132,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_400-003,1,HTTP 400,dead,
+baseline,1.0,permanent_400-027,1,HTTP 400,dead,
+baseline,1.0,rate_burst-080,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-075,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-107,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-153,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-020,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,malformed_hint-001,1,HTTP 503 (invalid header),pending,2.0
+baseline,1.0,rate_burst-079,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-084,2,HTTP 429,pending,3.0
+baseline,1.0,malformed_hint-016,2,HTTP 503 (invalid header),pending,3.0
+baseline,1.0,timeout_after_apply-034,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,rate_burst-127,2,HTTP 429,pending,3.0
+baseline,1.0,long_retry_hint-006,2,HTTP 429,pending,3.0
+baseline,1.0,timeout_after_apply-010,2,HTTP 200 (already applied),delivered,
+baseline,1.0,permanent_503-000,2,HTTP 503,pending,3.0
+baseline,1.0,rate_burst-039,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-048,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-124,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-176,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-134,2,HTTP 429,pending,3.0
+baseline,1.0,rate_burst-104,2,HTTP 429,pending,3.0
+baseline,1.0,permanent_503-011,2,HTTP 503,pending,3.0
+baseline,1.0,outage_hint-036,1,HTTP 503,pending,2.0
+baseline,1.0,outage_hint-030,1,HTTP 503,pending,2.0
+baseline,1.0,outage_hint-045,2,HTTP 503,pending,3.0
+baseline,1.0,timeout_after_apply-057,1,Timeout after receiver applied,pending,2.0
+baseline,1.0,outage_hint-077,1,HTTP 503,pending,2.0
+baseline,1.0,timeout_after_apply-005,2,HTTP 200 (already applied),delivered,
+baseline,1.0,outage_hint-097,2,HTTP 503,pending,3.0
+baseline,1.0,permanent_400-016,1,HTTP 400,dead,
+baseline,1.0,healthy-021,1,HTTP 200,delivered,
+baseline,2.0,timeout_after_apply-025,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,timeout_after_apply-037,2,HTTP 200 (already applied),delivered,
+baseline,2.0,long_retry_hint-013,1,HTTP 429,pending,3.0
+baseline,2.0,healthy-015,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-093,1,HTTP 503,pending,3.0
+baseline,2.0,healthy-002,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-032,2,HTTP 503,pending,4.0
+baseline,2.0,healthy-028,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-039,2,HTTP 503,pending,4.0
+baseline,2.0,long_retry_hint-005,1,HTTP 429,pending,3.0
+baseline,2.0,outage_hint-094,2,HTTP 503,pending,4.0
+baseline,2.0,malformed_hint-036,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,timeout_after_apply-046,2,HTTP 200 (already applied),delivered,
+baseline,2.0,timeout_after_apply-021,2,HTTP 200 (already applied),delivered,
+baseline,2.0,timeout_after_apply-001,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,timeout_after_apply-002,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,outage_hint-090,1,HTTP 503,pending,3.0
+baseline,2.0,permanent_503-018,2,HTTP 503,pending,4.0
+baseline,2.0,permanent_503-020,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-043,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,permanent_503-016,2,HTTP 503,pending,4.0
+baseline,2.0,healthy-011,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-000,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-053,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-020,2,HTTP 503,pending,4.0
+baseline,2.0,permanent_503-023,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-006,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-014,2,HTTP 200 (already applied),delivered,
+baseline,2.0,healthy-014,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-079,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-050,2,HTTP 503,pending,4.0
+baseline,2.0,malformed_hint-012,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,timeout_after_apply-032,2,HTTP 200 (already applied),delivered,
+baseline,2.0,outage_hint-019,2,HTTP 503,pending,4.0
+baseline,2.0,long_retry_hint-014,2,HTTP 429,pending,4.0
+baseline,2.0,timeout_after_apply-024,2,HTTP 200 (already applied),delivered,
+baseline,2.0,outage_hint-033,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-096,2,HTTP 503,pending,4.0
+baseline,2.0,timeout_after_apply-033,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-034,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,malformed_hint-008,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,malformed_hint-009,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,outage_hint-046,2,HTTP 503,pending,4.0
+baseline,2.0,timeout_after_apply-003,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,outage_hint-017,2,HTTP 503,pending,4.0
+baseline,2.0,permanent_503-015,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-068,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-081,1,HTTP 503,pending,3.0
+baseline,2.0,malformed_hint-038,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,outage_hint-015,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-058,1,HTTP 503,pending,3.0
+baseline,2.0,long_retry_hint-000,2,HTTP 429,pending,4.0
+baseline,2.0,permanent_503-006,1,HTTP 503,pending,3.0
+baseline,2.0,permanent_400-007,1,HTTP 400,dead,
+baseline,2.0,outage_hint-010,1,HTTP 503,pending,3.0
+baseline,2.0,healthy-041,1,HTTP 200,delivered,
+baseline,2.0,permanent_503-001,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-055,2,HTTP 200 (already applied),delivered,
+baseline,2.0,timeout_after_apply-019,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-010,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,outage_hint-098,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-001,2,HTTP 503,pending,4.0
+baseline,2.0,timeout_after_apply-051,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,permanent_503-021,1,HTTP 503,pending,3.0
+baseline,2.0,malformed_hint-033,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,outage_hint-062,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-048,2,HTTP 503,pending,4.0
+baseline,2.0,malformed_hint-003,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,healthy-037,1,HTTP 200,delivered,
+baseline,2.0,permanent_400-002,1,HTTP 400,dead,
+baseline,2.0,outage_hint-007,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-023,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-004,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,malformed_hint-021,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,healthy-047,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-084,1,HTTP 503,pending,3.0
+baseline,2.0,malformed_hint-037,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,outage_hint-037,2,HTTP 503,pending,4.0
+baseline,2.0,long_retry_hint-012,1,HTTP 429,pending,3.0
+baseline,2.0,outage_hint-074,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-040,2,HTTP 200 (already applied),delivered,
+baseline,2.0,outage_hint-052,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-065,2,HTTP 503,pending,4.0
+baseline,2.0,malformed_hint-002,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,outage_hint-061,1,HTTP 503,pending,3.0
+baseline,2.0,permanent_503-007,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-049,2,HTTP 503,pending,4.0
+baseline,2.0,malformed_hint-011,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,healthy-034,1,HTTP 200,delivered,
+baseline,2.0,long_retry_hint-004,2,HTTP 429,pending,4.0
+baseline,2.0,healthy-039,1,HTTP 200,delivered,
+baseline,2.0,timeout_after_apply-027,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,timeout_after_apply-007,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-024,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,outage_hint-088,2,HTTP 503,pending,4.0
+baseline,2.0,timeout_after_apply-016,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,outage_hint-086,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-023,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-076,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-013,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-014,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,outage_hint-070,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-056,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,permanent_400-014,1,HTTP 400,dead,
+baseline,2.0,malformed_hint-028,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,timeout_after_apply-050,2,HTTP 200 (already applied),delivered,
+baseline,2.0,timeout_after_apply-000,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-025,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,healthy-024,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-064,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-035,1,HTTP 503,pending,3.0
+baseline,2.0,permanent_400-005,1,HTTP 400,dead,
+baseline,2.0,permanent_503-004,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-011,2,HTTP 200 (already applied),delivered,
+baseline,2.0,malformed_hint-022,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,malformed_hint-029,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,long_retry_hint-001,1,HTTP 429,pending,3.0
+baseline,2.0,outage_hint-038,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-018,1,HTTP 503,pending,3.0
+baseline,2.0,malformed_hint-013,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,outage_hint-083,2,HTTP 503,pending,4.0
+baseline,2.0,permanent_503-003,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-012,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-055,2,HTTP 503,pending,4.0
+baseline,2.0,permanent_503-014,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-003,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-054,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-040,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-075,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-060,1,HTTP 503,pending,3.0
+baseline,2.0,permanent_400-017,1,HTTP 400,dead,
+baseline,2.0,timeout_after_apply-049,2,HTTP 200 (already applied),delivered,
+baseline,2.0,malformed_hint-015,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,timeout_after_apply-047,2,HTTP 200 (already applied),delivered,
+baseline,2.0,permanent_503-022,2,HTTP 503,pending,4.0
+baseline,2.0,timeout_after_apply-018,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-000,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,malformed_hint-027,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,permanent_400-011,1,HTTP 400,dead,
+baseline,2.0,healthy-046,1,HTTP 200,delivered,
+baseline,2.0,healthy-010,1,HTTP 200,delivered,
+baseline,2.0,permanent_400-010,1,HTTP 400,dead,
+baseline,2.0,permanent_503-008,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-034,2,HTTP 503,pending,4.0
+baseline,2.0,malformed_hint-031,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,long_retry_hint-007,2,HTTP 429,pending,4.0
+baseline,2.0,timeout_after_apply-058,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,healthy-045,1,HTTP 200,delivered,
+baseline,2.0,timeout_after_apply-039,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,permanent_503-012,2,HTTP 503,pending,4.0
+baseline,2.0,long_retry_hint-008,2,HTTP 429,pending,4.0
+baseline,2.0,outage_hint-029,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-056,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-004,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-059,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,malformed_hint-023,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,outage_hint-027,2,HTTP 503,pending,4.0
+baseline,2.0,timeout_after_apply-008,2,HTTP 200 (already applied),delivered,
+baseline,2.0,timeout_after_apply-042,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,timeout_after_apply-053,2,HTTP 200 (already applied),delivered,
+baseline,2.0,timeout_after_apply-022,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,timeout_after_apply-054,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,healthy-008,1,HTTP 200,delivered,
+baseline,2.0,timeout_after_apply-045,1,Timeout after receiver applied,pending,3.0
+baseline,2.0,outage_hint-080,1,HTTP 503,pending,3.0
+baseline,2.0,timeout_after_apply-020,2,HTTP 200 (already applied),delivered,
+baseline,2.0,malformed_hint-018,1,HTTP 503 (invalid header),pending,3.0
+baseline,2.0,malformed_hint-001,2,HTTP 503 (invalid header),pending,4.0
+baseline,2.0,timeout_after_apply-034,2,HTTP 200 (already applied),delivered,
+baseline,2.0,healthy-038,1,HTTP 200,delivered,
+baseline,2.0,outage_hint-036,2,HTTP 503,pending,4.0
+baseline,2.0,outage_hint-078,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-030,2,HTTP 503,pending,4.0
+baseline,2.0,timeout_after_apply-057,2,HTTP 200 (already applied),delivered,
+baseline,2.0,outage_hint-009,1,HTTP 503,pending,3.0
+baseline,2.0,outage_hint-077,2,HTTP 503,pending,4.0
+baseline,3.0,outage_hint-025,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-016,3,HTTP 503,pending,7.0
+baseline,3.0,timeout_after_apply-025,2,HTTP 200 (already applied),delivered,
+baseline,3.0,long_retry_hint-013,2,HTTP 429,pending,5.0
+baseline,3.0,outage_hint-093,2,HTTP 503,pending,5.0
+baseline,3.0,long_retry_hint-005,2,HTTP 429,pending,5.0
+baseline,3.0,outage_hint-091,3,HTTP 503,pending,7.0
+baseline,3.0,malformed_hint-036,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,malformed_hint-020,3,HTTP 200,delivered,
+baseline,3.0,timeout_after_apply-001,2,HTTP 200 (already applied),delivered,
+baseline,3.0,timeout_after_apply-002,2,HTTP 200 (already applied),delivered,
+baseline,3.0,outage_hint-057,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-090,2,HTTP 503,pending,5.0
+baseline,3.0,long_retry_hint-010,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-146,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-066,3,HTTP 200,delivered,
+baseline,3.0,permanent_503-020,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-089,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-111,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-170,3,HTTP 200,delivered,
+baseline,3.0,timeout_after_apply-043,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-054,3,HTTP 200,delivered,
+baseline,3.0,outage_hint-092,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-000,3,HTTP 200,delivered,
+baseline,3.0,outage_hint-000,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-053,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-019,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-020,3,HTTP 200,delivered,
+baseline,3.0,permanent_503-009,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-059,3,HTTP 503,pending,7.0
+baseline,3.0,permanent_503-023,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-006,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-078,3,HTTP 200,delivered,
+baseline,3.0,outage_hint-079,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-046,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-002,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-122,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-085,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-105,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-051,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-010,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-021,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-041,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-043,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-095,3,HTTP 503,pending,7.0
+baseline,3.0,malformed_hint-005,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-077,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-022,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-056,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-042,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-028,3,HTTP 503,pending,7.0
+baseline,3.0,long_retry_hint-002,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-033,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-045,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-005,3,HTTP 503,pending,7.0
+baseline,3.0,malformed_hint-039,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-149,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-008,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-069,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-166,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-002,3,HTTP 503,pending,7.0
+baseline,3.0,malformed_hint-009,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-038,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-067,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-013,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-031,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-021,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-169,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-003,2,HTTP 200 (already applied),delivered,
+baseline,3.0,permanent_503-015,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-068,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-081,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-015,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-103,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-071,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-074,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-118,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-058,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-059,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-162,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-070,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-006,2,HTTP 503,pending,5.0
+baseline,3.0,permanent_503-024,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-010,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-024,3,HTTP 503,pending,7.0
+baseline,3.0,permanent_503-001,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-151,3,HTTP 429,pending,7.0
+baseline,3.0,long_retry_hint-011,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-055,3,HTTP 429,pending,7.0
+baseline,3.0,long_retry_hint-003,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-063,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-161,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-035,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-028,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-019,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-141,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-010,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,outage_hint-098,2,HTTP 503,pending,5.0
+baseline,3.0,timeout_after_apply-051,2,HTTP 200 (already applied),delivered,
+baseline,3.0,permanent_503-021,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-069,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-033,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,outage_hint-066,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-129,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-061,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-017,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-096,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-152,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-003,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-076,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-026,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-034,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-036,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-099,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-007,2,HTTP 503,pending,5.0
+baseline,3.0,timeout_after_apply-023,2,HTTP 200 (already applied),delivered,
+baseline,3.0,malformed_hint-021,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,outage_hint-041,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-084,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-108,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-114,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-024,3,HTTP 429,pending,7.0
+baseline,3.0,long_retry_hint-012,2,HTTP 429,pending,5.0
+baseline,3.0,rate_burst-027,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-074,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-099,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-052,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-121,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-014,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-159,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-061,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-081,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-008,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-030,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-011,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-163,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-178,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-115,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-157,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-120,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-027,2,HTTP 200 (already applied),delivered,
+baseline,3.0,timeout_after_apply-007,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-116,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-040,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-155,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-002,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-119,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-174,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-016,2,HTTP 200 (already applied),delivered,
+baseline,3.0,outage_hint-086,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-093,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-071,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-128,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-035,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-065,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-076,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-067,3,HTTP 503,pending,7.0
+baseline,3.0,timeout_after_apply-013,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-068,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-014,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,outage_hint-070,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-001,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-072,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-030,3,HTTP 200,delivered,
+baseline,3.0,timeout_after_apply-056,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-058,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-172,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-073,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-140,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-028,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,malformed_hint-019,3,HTTP 200,delivered,
+baseline,3.0,timeout_after_apply-000,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-136,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-052,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-082,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-064,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-062,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-035,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-033,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-051,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-087,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-086,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-004,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-088,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-022,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-139,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-029,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-003,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-173,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-037,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-082,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-009,3,HTTP 429,pending,7.0
+baseline,3.0,long_retry_hint-001,2,HTTP 429,pending,5.0
+baseline,3.0,rate_burst-177,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-135,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-025,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-044,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-018,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-150,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-016,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-137,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-013,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-044,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-003,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-011,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-005,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-004,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-064,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-089,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-179,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-003,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-054,2,HTTP 503,pending,5.0
+baseline,3.0,rate_burst-171,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-138,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-143,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-083,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-075,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-060,2,HTTP 503,pending,5.0
+baseline,3.0,permanent_503-019,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-133,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-094,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-015,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-026,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-015,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-018,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-167,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-168,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-032,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-085,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-042,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-131,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-100,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-018,2,HTTP 200 (already applied),delivered,
+baseline,3.0,outage_hint-026,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-072,3,HTTP 503,pending,7.0
+baseline,3.0,malformed_hint-017,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-147,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-125,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-097,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-032,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-087,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-095,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-049,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-005,3,HTTP 503,pending,7.0
+baseline,3.0,malformed_hint-031,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-017,3,HTTP 429,pending,7.0
+baseline,3.0,long_retry_hint-009,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-013,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-050,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-007,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-090,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-010,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-043,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-063,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-058,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-006,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-102,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-047,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-060,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-014,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-160,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-156,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-031,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-123,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-013,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-039,2,HTTP 200 (already applied),delivered,
+baseline,3.0,malformed_hint-007,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-053,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-142,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-148,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-126,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-004,2,HTTP 503,pending,5.0
+baseline,3.0,timeout_after_apply-059,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-101,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-012,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-175,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-165,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-022,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-023,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,malformed_hint-006,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-023,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-042,2,HTTP 200 (already applied),delivered,
+baseline,3.0,timeout_after_apply-022,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-132,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-080,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-054,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-075,3,HTTP 429,pending,7.0
+baseline,3.0,timeout_after_apply-045,2,HTTP 200 (already applied),delivered,
+baseline,3.0,rate_burst-107,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-153,3,HTTP 429,pending,7.0
+baseline,3.0,outage_hint-080,2,HTTP 503,pending,5.0
+baseline,3.0,malformed_hint-018,2,HTTP 503 (invalid header),pending,5.0
+baseline,3.0,rate_burst-079,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-084,3,HTTP 429,pending,7.0
+baseline,3.0,malformed_hint-016,3,HTTP 200,delivered,
+baseline,3.0,rate_burst-127,3,HTTP 429,pending,7.0
+baseline,3.0,long_retry_hint-006,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-000,3,HTTP 503,pending,7.0
+baseline,3.0,rate_burst-039,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-048,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-124,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-176,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-134,3,HTTP 429,pending,7.0
+baseline,3.0,rate_burst-104,3,HTTP 429,pending,7.0
+baseline,3.0,permanent_503-011,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-078,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-045,3,HTTP 503,pending,7.0
+baseline,3.0,outage_hint-009,2,HTTP 503,pending,5.0
+baseline,3.0,outage_hint-097,3,HTTP 503,pending,7.0
+baseline,4.0,outage_hint-032,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-039,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-094,3,HTTP 503,pending,8.0
+baseline,4.0,permanent_503-018,3,HTTP 503,pending,8.0
+baseline,4.0,permanent_503-016,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-020,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-050,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-012,3,HTTP 200,delivered,
+baseline,4.0,outage_hint-019,3,HTTP 503,pending,8.0
+baseline,4.0,long_retry_hint-014,3,HTTP 429,pending,8.0
+baseline,4.0,outage_hint-033,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-096,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-034,3,HTTP 200,delivered,
+baseline,4.0,malformed_hint-008,3,HTTP 200,delivered,
+baseline,4.0,outage_hint-046,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-017,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-038,3,HTTP 200,delivered,
+baseline,4.0,long_retry_hint-000,3,HTTP 429,pending,8.0
+baseline,4.0,outage_hint-001,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-062,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-048,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-004,3,HTTP 200,delivered,
+baseline,4.0,malformed_hint-037,3,HTTP 200,delivered,
+baseline,4.0,outage_hint-037,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-065,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-002,3,HTTP 200,delivered,
+baseline,4.0,permanent_503-007,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-049,3,HTTP 503,pending,8.0
+baseline,4.0,long_retry_hint-004,3,HTTP 429,pending,8.0
+baseline,4.0,malformed_hint-024,3,HTTP 200,delivered,
+baseline,4.0,outage_hint-088,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-023,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-025,3,HTTP 200,delivered,
+baseline,4.0,outage_hint-038,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-083,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-012,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-055,3,HTTP 503,pending,8.0
+baseline,4.0,permanent_503-014,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-040,3,HTTP 503,pending,8.0
+baseline,4.0,permanent_503-022,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-000,3,HTTP 200,delivered,
+baseline,4.0,malformed_hint-027,3,HTTP 200,delivered,
+baseline,4.0,permanent_503-008,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-034,3,HTTP 503,pending,8.0
+baseline,4.0,long_retry_hint-007,3,HTTP 429,pending,8.0
+baseline,4.0,permanent_503-012,3,HTTP 503,pending,8.0
+baseline,4.0,long_retry_hint-008,3,HTTP 429,pending,8.0
+baseline,4.0,outage_hint-029,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-056,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-027,3,HTTP 503,pending,8.0
+baseline,4.0,malformed_hint-001,3,HTTP 200,delivered,
+baseline,4.0,outage_hint-036,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-030,3,HTTP 503,pending,8.0
+baseline,4.0,outage_hint-077,3,HTTP 503,pending,8.0
+baseline,5.0,long_retry_hint-013,3,HTTP 429,pending,9.0
+baseline,5.0,outage_hint-093,3,HTTP 503,pending,9.0
+baseline,5.0,long_retry_hint-005,3,HTTP 429,pending,9.0
+baseline,5.0,malformed_hint-036,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-090,3,HTTP 503,pending,9.0
+baseline,5.0,permanent_503-020,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-000,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-053,3,HTTP 503,pending,9.0
+baseline,5.0,permanent_503-023,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-006,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-079,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-009,3,HTTP 200,delivered,
+baseline,5.0,permanent_503-015,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-068,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-081,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-015,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-058,3,HTTP 503,pending,9.0
+baseline,5.0,permanent_503-006,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-010,3,HTTP 503,pending,9.0
+baseline,5.0,permanent_503-001,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-010,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-098,3,HTTP 503,pending,9.0
+baseline,5.0,permanent_503-021,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-033,3,HTTP 200,delivered,
+baseline,5.0,malformed_hint-003,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-007,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-021,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-084,3,HTTP 503,pending,9.0
+baseline,5.0,long_retry_hint-012,3,HTTP 429,pending,9.0
+baseline,5.0,outage_hint-074,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-052,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-061,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-011,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-086,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-076,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-014,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-070,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-028,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-064,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-035,3,HTTP 503,pending,9.0
+baseline,5.0,permanent_503-004,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-022,3,HTTP 200,delivered,
+baseline,5.0,malformed_hint-029,3,HTTP 200,delivered,
+baseline,5.0,long_retry_hint-001,3,HTTP 429,pending,9.0
+baseline,5.0,outage_hint-018,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-013,3,HTTP 200,delivered,
+baseline,5.0,permanent_503-003,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-003,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-054,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-075,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-060,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-015,3,HTTP 200,delivered,
+baseline,5.0,malformed_hint-031,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-004,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-023,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-080,3,HTTP 503,pending,9.0
+baseline,5.0,malformed_hint-018,3,HTTP 200,delivered,
+baseline,5.0,outage_hint-078,3,HTTP 503,pending,9.0
+baseline,5.0,outage_hint-009,3,HTTP 503,pending,9.0
+baseline,7.0,outage_hint-025,4,HTTP 503,dead,
+baseline,7.0,outage_hint-016,4,HTTP 503,dead,
+baseline,7.0,outage_hint-091,4,HTTP 503,dead,
+baseline,7.0,outage_hint-057,4,HTTP 503,dead,
+baseline,7.0,long_retry_hint-010,4,HTTP 429,dead,
+baseline,7.0,outage_hint-092,4,HTTP 503,dead,
+baseline,7.0,permanent_503-009,4,HTTP 503,dead,
+baseline,7.0,outage_hint-059,4,HTTP 503,dead,
+baseline,7.0,rate_burst-046,4,HTTP 200,delivered,
+baseline,7.0,rate_burst-002,4,HTTP 200,delivered,
+baseline,7.0,rate_burst-122,4,HTTP 200,delivered,
+baseline,7.0,outage_hint-085,4,HTTP 503,dead,
+baseline,7.0,rate_burst-105,4,HTTP 200,delivered,
+baseline,7.0,rate_burst-051,4,HTTP 200,delivered,
+baseline,7.0,permanent_503-010,4,HTTP 503,dead,
+baseline,7.0,outage_hint-021,4,HTTP 503,dead,
+baseline,7.0,rate_burst-041,4,HTTP 200,delivered,
+baseline,7.0,rate_burst-043,4,HTTP 200,delivered,
+baseline,7.0,outage_hint-095,4,HTTP 503,dead,
+baseline,7.0,rate_burst-077,4,HTTP 200,delivered,
+baseline,7.0,outage_hint-022,4,HTTP 503,dead,
+baseline,7.0,rate_burst-056,4,HTTP 200,delivered,
+baseline,7.0,outage_hint-042,4,HTTP 503,dead,
+baseline,7.0,outage_hint-028,4,HTTP 503,dead,
+baseline,7.0,long_retry_hint-002,4,HTTP 429,dead,
+baseline,7.0,rate_burst-045,4,HTTP 200,delivered,
+baseline,7.0,outage_hint-005,4,HTTP 503,dead,
+baseline,7.0,rate_burst-149,4,HTTP 429,dead,
+baseline,7.0,outage_hint-008,4,HTTP 503,dead,
+baseline,7.0,outage_hint-069,4,HTTP 503,dead,
+baseline,7.0,rate_burst-166,4,HTTP 429,dead,
+baseline,7.0,permanent_503-002,4,HTTP 503,dead,
+baseline,7.0,rate_burst-038,4,HTTP 429,dead,
+baseline,7.0,rate_burst-067,4,HTTP 429,dead,
+baseline,7.0,permanent_503-013,4,HTTP 503,dead,
+baseline,7.0,outage_hint-031,4,HTTP 503,dead,
+baseline,7.0,rate_burst-021,4,HTTP 429,dead,
+baseline,7.0,rate_burst-169,4,HTTP 429,dead,
+baseline,7.0,rate_burst-103,4,HTTP 429,dead,
+baseline,7.0,outage_hint-071,4,HTTP 503,dead,
+baseline,7.0,rate_burst-074,4,HTTP 429,dead,
+baseline,7.0,rate_burst-118,4,HTTP 429,dead,
+baseline,7.0,rate_burst-059,4,HTTP 429,dead,
+baseline,7.0,rate_burst-162,4,HTTP 429,dead,
+baseline,7.0,rate_burst-070,4,HTTP 429,dead,
+baseline,7.0,permanent_503-024,4,HTTP 503,dead,
+baseline,7.0,outage_hint-024,4,HTTP 503,dead,
+baseline,7.0,rate_burst-151,4,HTTP 429,dead,
+baseline,7.0,long_retry_hint-011,4,HTTP 429,dead,
+baseline,7.0,rate_burst-055,4,HTTP 429,dead,
+baseline,7.0,long_retry_hint-003,4,HTTP 429,dead,
+baseline,7.0,outage_hint-063,4,HTTP 503,dead,
+baseline,7.0,rate_burst-161,4,HTTP 429,dead,
+baseline,7.0,rate_burst-035,4,HTTP 429,dead,
+baseline,7.0,rate_burst-028,4,HTTP 429,dead,
+baseline,7.0,rate_burst-141,4,HTTP 429,dead,
+baseline,7.0,rate_burst-069,4,HTTP 429,dead,
+baseline,7.0,outage_hint-066,4,HTTP 503,dead,
+baseline,7.0,rate_burst-129,4,HTTP 429,dead,
+baseline,7.0,rate_burst-061,4,HTTP 429,dead,
+baseline,7.0,permanent_503-017,4,HTTP 503,dead,
+baseline,7.0,rate_burst-096,4,HTTP 429,dead,
+baseline,7.0,rate_burst-152,4,HTTP 429,dead,
+baseline,7.0,rate_burst-076,4,HTTP 429,dead,
+baseline,7.0,rate_burst-034,4,HTTP 429,dead,
+baseline,7.0,rate_burst-036,4,HTTP 429,dead,
+baseline,7.0,outage_hint-099,4,HTTP 503,dead,
+baseline,7.0,outage_hint-041,4,HTTP 503,dead,
+baseline,7.0,rate_burst-108,4,HTTP 429,dead,
+baseline,7.0,rate_burst-114,4,HTTP 429,dead,
+baseline,7.0,rate_burst-024,4,HTTP 429,dead,
+baseline,7.0,rate_burst-027,4,HTTP 429,dead,
+baseline,7.0,rate_burst-099,4,HTTP 429,dead,
+baseline,7.0,rate_burst-121,4,HTTP 429,dead,
+baseline,7.0,outage_hint-014,4,HTTP 503,dead,
+baseline,7.0,rate_burst-159,4,HTTP 429,dead,
+baseline,7.0,rate_burst-081,4,HTTP 429,dead,
+baseline,7.0,rate_burst-008,4,HTTP 429,dead,
+baseline,7.0,rate_burst-030,4,HTTP 429,dead,
+baseline,7.0,rate_burst-163,4,HTTP 429,dead,
+baseline,7.0,rate_burst-178,4,HTTP 429,dead,
+baseline,7.0,rate_burst-115,4,HTTP 429,dead,
+baseline,7.0,rate_burst-157,4,HTTP 429,dead,
+baseline,7.0,rate_burst-120,4,HTTP 429,dead,
+baseline,7.0,rate_burst-116,4,HTTP 429,dead,
+baseline,7.0,rate_burst-040,4,HTTP 429,dead,
+baseline,7.0,rate_burst-155,4,HTTP 429,dead,
+baseline,7.0,outage_hint-002,4,HTTP 503,dead,
+baseline,7.0,rate_burst-119,4,HTTP 429,dead,
+baseline,7.0,rate_burst-174,4,HTTP 429,dead,
+baseline,7.0,rate_burst-093,4,HTTP 429,dead,
+baseline,7.0,rate_burst-071,4,HTTP 429,dead,
+baseline,7.0,rate_burst-128,4,HTTP 429,dead,
+baseline,7.0,rate_burst-065,4,HTTP 429,dead,
+baseline,7.0,outage_hint-067,4,HTTP 503,dead,
+baseline,7.0,rate_burst-068,4,HTTP 429,dead,
+baseline,7.0,rate_burst-001,4,HTTP 429,dead,
+baseline,7.0,rate_burst-072,4,HTTP 429,dead,
+baseline,7.0,rate_burst-058,4,HTTP 429,dead,
+baseline,7.0,rate_burst-172,4,HTTP 429,dead,
+baseline,7.0,outage_hint-073,4,HTTP 503,dead,
+baseline,7.0,rate_burst-140,4,HTTP 429,dead,
+baseline,7.0,rate_burst-136,4,HTTP 429,dead,
+baseline,7.0,rate_burst-052,4,HTTP 429,dead,
+baseline,7.0,rate_burst-082,4,HTTP 429,dead,
+baseline,7.0,rate_burst-062,4,HTTP 429,dead,
+baseline,7.0,rate_burst-033,4,HTTP 429,dead,
+baseline,7.0,outage_hint-051,4,HTTP 503,dead,
+baseline,7.0,outage_hint-087,4,HTTP 503,dead,
+baseline,7.0,rate_burst-086,4,HTTP 429,dead,
+baseline,7.0,rate_burst-088,4,HTTP 429,dead,
+baseline,7.0,rate_burst-139,4,HTTP 429,dead,
+baseline,7.0,rate_burst-003,4,HTTP 429,dead,
+baseline,7.0,rate_burst-173,4,HTTP 429,dead,
+baseline,7.0,rate_burst-037,4,HTTP 429,dead,
+baseline,7.0,outage_hint-082,4,HTTP 503,dead,
+baseline,7.0,rate_burst-009,4,HTTP 429,dead,
+baseline,7.0,rate_burst-177,4,HTTP 429,dead,
+baseline,7.0,rate_burst-135,4,HTTP 429,dead,
+baseline,7.0,rate_burst-025,4,HTTP 429,dead,
+baseline,7.0,outage_hint-044,4,HTTP 503,dead,
+baseline,7.0,rate_burst-150,4,HTTP 429,dead,
+baseline,7.0,rate_burst-016,4,HTTP 429,dead,
+baseline,7.0,rate_burst-137,4,HTTP 429,dead,
+baseline,7.0,rate_burst-044,4,HTTP 429,dead,
+baseline,7.0,outage_hint-011,4,HTTP 503,dead,
+baseline,7.0,rate_burst-005,4,HTTP 429,dead,
+baseline,7.0,rate_burst-004,4,HTTP 429,dead,
+baseline,7.0,rate_burst-064,4,HTTP 429,dead,
+baseline,7.0,outage_hint-089,4,HTTP 503,dead,
+baseline,7.0,rate_burst-179,4,HTTP 429,dead,
+baseline,7.0,rate_burst-171,4,HTTP 429,dead,
+baseline,7.0,rate_burst-138,4,HTTP 429,dead,
+baseline,7.0,rate_burst-143,4,HTTP 429,dead,
+baseline,7.0,rate_burst-083,4,HTTP 429,dead,
+baseline,7.0,permanent_503-019,4,HTTP 503,dead,
+baseline,7.0,rate_burst-133,4,HTTP 429,dead,
+baseline,7.0,rate_burst-094,4,HTTP 429,dead,
+baseline,7.0,rate_burst-015,4,HTTP 429,dead,
+baseline,7.0,rate_burst-026,4,HTTP 429,dead,
+baseline,7.0,rate_burst-018,4,HTTP 429,dead,
+baseline,7.0,rate_burst-167,4,HTTP 429,dead,
+baseline,7.0,rate_burst-168,4,HTTP 429,dead,
+baseline,7.0,rate_burst-032,4,HTTP 429,dead,
+baseline,7.0,rate_burst-085,4,HTTP 429,dead,
+baseline,7.0,rate_burst-042,4,HTTP 429,dead,
+baseline,7.0,rate_burst-131,4,HTTP 429,dead,
+baseline,7.0,rate_burst-100,4,HTTP 429,dead,
+baseline,7.0,outage_hint-026,4,HTTP 503,dead,
+baseline,7.0,outage_hint-072,4,HTTP 503,dead,
+baseline,7.0,rate_burst-147,4,HTTP 429,dead,
+baseline,7.0,rate_burst-125,4,HTTP 429,dead,
+baseline,7.0,rate_burst-097,4,HTTP 429,dead,
+baseline,7.0,rate_burst-087,4,HTTP 429,dead,
+baseline,7.0,rate_burst-095,4,HTTP 429,dead,
+baseline,7.0,rate_burst-049,4,HTTP 429,dead,
+baseline,7.0,permanent_503-005,4,HTTP 503,dead,
+baseline,7.0,rate_burst-017,4,HTTP 429,dead,
+baseline,7.0,long_retry_hint-009,4,HTTP 429,dead,
+baseline,7.0,outage_hint-013,4,HTTP 503,dead,
+baseline,7.0,rate_burst-050,4,HTTP 429,dead,
+baseline,7.0,rate_burst-007,4,HTTP 429,dead,
+baseline,7.0,rate_burst-090,4,HTTP 429,dead,
+baseline,7.0,rate_burst-010,4,HTTP 429,dead,
+baseline,7.0,outage_hint-043,4,HTTP 503,dead,
+baseline,7.0,rate_burst-063,4,HTTP 429,dead,
+baseline,7.0,rate_burst-006,4,HTTP 429,dead,
+baseline,7.0,rate_burst-102,4,HTTP 429,dead,
+baseline,7.0,outage_hint-047,4,HTTP 503,dead,
+baseline,7.0,rate_burst-060,4,HTTP 429,dead,
+baseline,7.0,rate_burst-014,4,HTTP 429,dead,
+baseline,7.0,rate_burst-160,4,HTTP 429,dead,
+baseline,7.0,rate_burst-156,4,HTTP 429,dead,
+baseline,7.0,rate_burst-031,4,HTTP 429,dead,
+baseline,7.0,rate_burst-123,4,HTTP 429,dead,
+baseline,7.0,rate_burst-013,4,HTTP 429,dead,
+baseline,7.0,rate_burst-053,4,HTTP 429,dead,
+baseline,7.0,rate_burst-142,4,HTTP 429,dead,
+baseline,7.0,rate_burst-148,4,HTTP 429,dead,
+baseline,7.0,rate_burst-126,4,HTTP 429,dead,
+baseline,7.0,rate_burst-101,4,HTTP 429,dead,
+baseline,7.0,rate_burst-012,4,HTTP 429,dead,
+baseline,7.0,rate_burst-175,4,HTTP 429,dead,
+baseline,7.0,rate_burst-165,4,HTTP 429,dead,
+baseline,7.0,rate_burst-022,4,HTTP 429,dead,
+baseline,7.0,rate_burst-023,4,HTTP 429,dead,
+baseline,7.0,rate_burst-132,4,HTTP 429,dead,
+baseline,7.0,rate_burst-080,4,HTTP 429,dead,
+baseline,7.0,rate_burst-075,4,HTTP 429,dead,
+baseline,7.0,rate_burst-107,4,HTTP 429,dead,
+baseline,7.0,rate_burst-153,4,HTTP 429,dead,
+baseline,7.0,rate_burst-079,4,HTTP 429,dead,
+baseline,7.0,rate_burst-084,4,HTTP 429,dead,
+baseline,7.0,rate_burst-127,4,HTTP 429,dead,
+baseline,7.0,long_retry_hint-006,4,HTTP 429,dead,
+baseline,7.0,permanent_503-000,4,HTTP 503,dead,
+baseline,7.0,rate_burst-039,4,HTTP 429,dead,
+baseline,7.0,rate_burst-048,4,HTTP 429,dead,
+baseline,7.0,rate_burst-124,4,HTTP 429,dead,
+baseline,7.0,rate_burst-176,4,HTTP 429,dead,
+baseline,7.0,rate_burst-134,4,HTTP 429,dead,
+baseline,7.0,rate_burst-104,4,HTTP 429,dead,
+baseline,7.0,permanent_503-011,4,HTTP 503,dead,
+baseline,7.0,outage_hint-045,4,HTTP 503,dead,
+baseline,7.0,outage_hint-097,4,HTTP 503,dead,
+baseline,8.0,outage_hint-032,4,HTTP 503,dead,
+baseline,8.0,outage_hint-039,4,HTTP 503,dead,
+baseline,8.0,outage_hint-094,4,HTTP 503,dead,
+baseline,8.0,permanent_503-018,4,HTTP 503,dead,
+baseline,8.0,permanent_503-016,4,HTTP 503,dead,
+baseline,8.0,outage_hint-020,4,HTTP 503,dead,
+baseline,8.0,outage_hint-050,4,HTTP 503,dead,
+baseline,8.0,outage_hint-019,4,HTTP 503,dead,
+baseline,8.0,long_retry_hint-014,4,HTTP 429,dead,
+baseline,8.0,outage_hint-033,4,HTTP 503,dead,
+baseline,8.0,outage_hint-096,4,HTTP 503,dead,
+baseline,8.0,outage_hint-046,4,HTTP 503,dead,
+baseline,8.0,outage_hint-017,4,HTTP 503,dead,
+baseline,8.0,long_retry_hint-000,4,HTTP 429,dead,
+baseline,8.0,outage_hint-001,4,HTTP 503,dead,
+baseline,8.0,outage_hint-062,4,HTTP 503,dead,
+baseline,8.0,outage_hint-048,4,HTTP 503,dead,
+baseline,8.0,outage_hint-037,4,HTTP 503,dead,
+baseline,8.0,outage_hint-065,4,HTTP 503,dead,
+baseline,8.0,permanent_503-007,4,HTTP 503,dead,
+baseline,8.0,outage_hint-049,4,HTTP 503,dead,
+baseline,8.0,long_retry_hint-004,4,HTTP 429,dead,
+baseline,8.0,outage_hint-088,4,HTTP 503,dead,
+baseline,8.0,outage_hint-023,4,HTTP 503,dead,
+baseline,8.0,outage_hint-038,4,HTTP 503,dead,
+baseline,8.0,outage_hint-083,4,HTTP 503,dead,
+baseline,8.0,outage_hint-012,4,HTTP 503,dead,
+baseline,8.0,outage_hint-055,4,HTTP 503,dead,
+baseline,8.0,permanent_503-014,4,HTTP 503,dead,
+baseline,8.0,outage_hint-040,4,HTTP 503,dead,
+baseline,8.0,permanent_503-022,4,HTTP 503,dead,
+baseline,8.0,permanent_503-008,4,HTTP 503,dead,
+baseline,8.0,outage_hint-034,4,HTTP 503,dead,
+baseline,8.0,long_retry_hint-007,4,HTTP 429,dead,
+baseline,8.0,permanent_503-012,4,HTTP 503,dead,
+baseline,8.0,long_retry_hint-008,4,HTTP 429,dead,
+baseline,8.0,outage_hint-029,4,HTTP 503,dead,
+baseline,8.0,outage_hint-056,4,HTTP 503,dead,
+baseline,8.0,outage_hint-027,4,HTTP 503,dead,
+baseline,8.0,outage_hint-036,4,HTTP 503,dead,
+baseline,8.0,outage_hint-030,4,HTTP 503,dead,
+baseline,8.0,outage_hint-077,4,HTTP 503,dead,
+baseline,9.0,long_retry_hint-013,4,HTTP 429,dead,
+baseline,9.0,outage_hint-093,4,HTTP 503,dead,
+baseline,9.0,long_retry_hint-005,4,HTTP 429,dead,
+baseline,9.0,outage_hint-090,4,HTTP 503,dead,
+baseline,9.0,permanent_503-020,4,HTTP 503,dead,
+baseline,9.0,outage_hint-000,4,HTTP 503,dead,
+baseline,9.0,outage_hint-053,4,HTTP 503,dead,
+baseline,9.0,permanent_503-023,4,HTTP 503,dead,
+baseline,9.0,outage_hint-006,4,HTTP 503,dead,
+baseline,9.0,outage_hint-079,4,HTTP 503,dead,
+baseline,9.0,permanent_503-015,4,HTTP 503,dead,
+baseline,9.0,outage_hint-068,4,HTTP 503,dead,
+baseline,9.0,outage_hint-081,4,HTTP 503,dead,
+baseline,9.0,outage_hint-015,4,HTTP 503,dead,
+baseline,9.0,outage_hint-058,4,HTTP 503,dead,
+baseline,9.0,permanent_503-006,4,HTTP 503,dead,
+baseline,9.0,outage_hint-010,4,HTTP 503,dead,
+baseline,9.0,permanent_503-001,4,HTTP 503,dead,
+baseline,9.0,outage_hint-098,4,HTTP 503,dead,
+baseline,9.0,permanent_503-021,4,HTTP 503,dead,
+baseline,9.0,outage_hint-007,4,HTTP 503,dead,
+baseline,9.0,outage_hint-084,4,HTTP 503,dead,
+baseline,9.0,long_retry_hint-012,4,HTTP 429,dead,
+baseline,9.0,outage_hint-074,4,HTTP 503,dead,
+baseline,9.0,outage_hint-052,4,HTTP 503,dead,
+baseline,9.0,outage_hint-061,4,HTTP 503,dead,
+baseline,9.0,outage_hint-086,4,HTTP 503,dead,
+baseline,9.0,outage_hint-076,4,HTTP 503,dead,
+baseline,9.0,outage_hint-070,4,HTTP 503,dead,
+baseline,9.0,outage_hint-064,4,HTTP 503,dead,
+baseline,9.0,outage_hint-035,4,HTTP 503,dead,
+baseline,9.0,permanent_503-004,4,HTTP 503,dead,
+baseline,9.0,long_retry_hint-001,4,HTTP 429,dead,
+baseline,9.0,outage_hint-018,4,HTTP 503,dead,
+baseline,9.0,permanent_503-003,4,HTTP 503,dead,
+baseline,9.0,outage_hint-003,4,HTTP 503,dead,
+baseline,9.0,outage_hint-054,4,HTTP 503,dead,
+baseline,9.0,outage_hint-075,4,HTTP 503,dead,
+baseline,9.0,outage_hint-060,4,HTTP 503,dead,
+baseline,9.0,outage_hint-004,4,HTTP 503,dead,
+baseline,9.0,outage_hint-080,4,HTTP 503,dead,
+baseline,9.0,outage_hint-078,4,HTTP 503,dead,
+baseline,9.0,outage_hint-009,4,HTTP 503,dead,
+adaptive,0.0,outage_hint-025,1,HTTP 503,pending,9.731160076848886
+adaptive,0.0,rate_burst-113,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-092,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-130,1,HTTP 200,delivered,
+adaptive,0.0,outage_hint-016,1,HTTP 503,pending,12.72356694970739
+adaptive,0.0,rate_burst-117,1,HTTP 200,delivered,
+adaptive,0.0,timeout_after_apply-004,1,Timeout after receiver applied,pending,0.88843580310095
+adaptive,0.0,rate_burst-110,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-112,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-091,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-029,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-098,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-164,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-106,1,HTTP 429,pending,2.6433048514289683
+adaptive,0.0,healthy-044,1,HTTP 200,delivered,
+adaptive,0.0,outage_hint-091,1,HTTP 503,pending,10.465413232853331
+adaptive,0.0,healthy-022,1,HTTP 200,delivered,
+adaptive,0.0,timeout_after_apply-041,1,Timeout after receiver applied,pending,0.6752110842279315
+adaptive,0.0,rate_burst-144,1,HTTP 429,pending,2.088117182377344
+adaptive,0.0,permanent_400-019,1,HTTP 400,dead,
+adaptive,0.0,malformed_hint-020,1,HTTP 503 (invalid header),pending,0.6244452111288241
+adaptive,0.0,rate_burst-109,1,HTTP 429,pending,2.2427935951759466
+adaptive,0.0,rate_burst-073,1,HTTP 429,pending,2.1432621146883633
+adaptive,0.0,rate_burst-145,1,HTTP 429,pending,2.148192675662966
+adaptive,0.0,rate_burst-158,1,HTTP 429,pending,2.157681254051882
+adaptive,0.0,outage_hint-057,1,HTTP 503,pending,9.841078984015756
+adaptive,0.0,rate_burst-057,1,HTTP 429,pending,2.6959216486940685
+adaptive,0.0,long_retry_hint-010,1,HTTP 429,dead,
+adaptive,0.0,rate_burst-154,1,HTTP 429,pending,2.1375990570727104
+adaptive,0.0,timeout_after_apply-026,1,Timeout after receiver applied,pending,0.7345788454039472
+adaptive,0.0,rate_burst-047,1,HTTP 429,pending,2.7762721915642565
+adaptive,0.0,rate_burst-011,1,HTTP 429,pending,2.7460495095180097
+adaptive,0.0,rate_burst-146,1,HTTP 429,pending,2.4962032594639707
+adaptive,0.0,rate_burst-066,1,HTTP 429,pending,2.97304328741532
+adaptive,0.0,rate_burst-089,1,HTTP 429,pending,2.9457065257053694
+adaptive,0.0,rate_burst-111,1,HTTP 429,pending,2.4734338886595637
+adaptive,0.0,rate_burst-170,1,HTTP 429,pending,2.7075222980172047
+adaptive,0.0,rate_burst-054,1,HTTP 429,pending,2.2258773752208367
+adaptive,0.0,outage_hint-092,1,HTTP 503,pending,11.109095764999717
+adaptive,0.0,rate_burst-000,1,HTTP 429,pending,2.460533256253131
+adaptive,0.0,rate_burst-019,1,HTTP 429,pending,2.9870757832385677
+adaptive,0.0,rate_burst-020,1,HTTP 429,pending,2.5934210115059355
+adaptive,0.0,permanent_400-012,1,HTTP 400,dead,
+adaptive,0.0,permanent_503-009,1,HTTP 503,pending,0.6591986950807069
+adaptive,0.0,outage_hint-059,1,HTTP 503,pending,11.607067713639228
+adaptive,0.0,timeout_after_apply-052,1,Timeout after receiver applied,pending,0.9574750776084533
+adaptive,0.0,timeout_after_apply-048,1,Timeout after receiver applied,pending,0.6581292183149772
+adaptive,0.0,rate_burst-078,1,HTTP 429,pending,2.9295068432225038
+adaptive,0.0,rate_burst-046,1,HTTP 429,pending,2.1142925875277805
+adaptive,0.0,rate_burst-002,1,HTTP 429,pending,2.5290084069830505
+adaptive,0.0,timeout_after_apply-006,1,Timeout after receiver applied,pending,0.667870835105258
+adaptive,0.0,rate_burst-122,1,HTTP 429,pending,2.6808347655537923
+adaptive,0.0,outage_hint-085,1,HTTP 503,pending,12.219438415615627
+adaptive,0.0,rate_burst-105,1,HTTP 429,pending,2.8568501417452854
+adaptive,0.0,rate_burst-051,1,HTTP 429,pending,2.413711856468522
+adaptive,0.0,permanent_503-010,1,HTTP 503,pending,0.763156117389964
+adaptive,0.0,outage_hint-021,1,HTTP 503,pending,11.007113053440259
+adaptive,0.0,rate_burst-041,1,HTTP 429,pending,2.621245561709886
+adaptive,0.0,rate_burst-043,1,HTTP 429,pending,2.4403811283148253
+adaptive,0.0,outage_hint-095,1,HTTP 503,pending,12.315840137924347
+adaptive,0.0,timeout_after_apply-012,1,Timeout after receiver applied,pending,0.500988723934906
+adaptive,0.0,malformed_hint-005,1,HTTP 503 (invalid header),pending,0.5726402752285921
+adaptive,0.0,permanent_400-001,1,HTTP 400,dead,
+adaptive,0.0,rate_burst-077,1,HTTP 429,pending,2.3702569557376916
+adaptive,0.0,outage_hint-022,1,HTTP 503,pending,12.145852326472898
+adaptive,0.0,rate_burst-056,1,HTTP 429,pending,2.790137094528155
+adaptive,0.0,outage_hint-042,1,HTTP 503,pending,9.254540549509434
+adaptive,0.0,outage_hint-028,1,HTTP 503,pending,12.902940872475721
+adaptive,0.0,long_retry_hint-002,1,HTTP 429,dead,
+adaptive,0.0,rate_burst-045,1,HTTP 429,pending,2.462689978117297
+adaptive,0.0,outage_hint-005,1,HTTP 503,pending,9.264377336902793
+adaptive,0.0,malformed_hint-039,1,HTTP 503 (invalid header),pending,0.6514379877818165
+adaptive,0.0,rate_burst-149,1,HTTP 429,pending,2.3435162676810934
+adaptive,0.0,outage_hint-008,1,HTTP 503,pending,9.622340380714949
+adaptive,0.0,outage_hint-069,1,HTTP 503,pending,12.034483006139185
+adaptive,0.0,rate_burst-166,1,HTTP 429,pending,2.5106172558746245
+adaptive,0.0,permanent_503-002,1,HTTP 503,pending,0.9810401302636976
+adaptive,0.0,healthy-009,1,HTTP 200,delivered,
+adaptive,0.0,timeout_after_apply-038,1,Timeout after receiver applied,pending,0.7091705979472573
+adaptive,0.0,rate_burst-038,1,HTTP 429,pending,2.2859305902817155
+adaptive,0.0,rate_burst-067,1,HTTP 429,pending,2.0133258395644673
+adaptive,0.0,permanent_503-013,1,HTTP 503,pending,0.9612222306415608
+adaptive,0.0,outage_hint-031,1,HTTP 503,pending,8.862697985570497
+adaptive,0.0,rate_burst-021,1,HTTP 429,pending,2.3302476277227213
+adaptive,0.0,rate_burst-169,1,HTTP 429,pending,2.3048232030216558
+adaptive,0.0,rate_burst-103,1,HTTP 429,pending,2.3034141309103333
+adaptive,0.0,outage_hint-071,1,HTTP 503,pending,10.299668781077376
+adaptive,0.0,healthy-048,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-074,1,HTTP 429,pending,2.7620646320802664
+adaptive,0.0,rate_burst-118,1,HTTP 429,pending,2.460244371264093
+adaptive,0.0,rate_burst-059,1,HTTP 429,pending,2.3971897209677526
+adaptive,0.0,rate_burst-162,1,HTTP 429,pending,2.5835610239774907
+adaptive,0.0,rate_burst-070,1,HTTP 429,pending,2.994402212064668
+adaptive,0.0,permanent_503-024,1,HTTP 503,pending,0.6428621942249612
+adaptive,0.0,outage_hint-024,1,HTTP 503,pending,11.886766823721503
+adaptive,0.0,rate_burst-151,1,HTTP 429,pending,2.303734989584333
+adaptive,0.0,long_retry_hint-011,1,HTTP 429,dead,
+adaptive,0.0,rate_burst-055,1,HTTP 429,pending,2.511767025066706
+adaptive,0.0,long_retry_hint-003,1,HTTP 429,dead,
+adaptive,0.0,outage_hint-063,1,HTTP 503,pending,9.819681237000708
+adaptive,0.0,rate_burst-161,1,HTTP 429,pending,2.4602374595755223
+adaptive,0.0,rate_burst-035,1,HTTP 429,pending,2.892841668913567
+adaptive,0.0,rate_burst-028,1,HTTP 429,pending,2.0203922352068813
+adaptive,0.0,timeout_after_apply-028,1,Timeout after receiver applied,pending,0.6774787786254344
+adaptive,0.0,rate_burst-141,1,HTTP 429,pending,2.1956387319441495
+adaptive,0.0,healthy-017,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-069,1,HTTP 429,pending,2.4912926940835862
+adaptive,0.0,outage_hint-066,1,HTTP 503,pending,8.13413426612856
+adaptive,0.0,timeout_after_apply-015,1,Timeout after receiver applied,pending,0.8890839224215975
+adaptive,0.0,rate_burst-129,1,HTTP 429,pending,2.528506337007906
+adaptive,0.0,rate_burst-061,1,HTTP 429,pending,2.8552172128355178
+adaptive,0.0,permanent_503-017,1,HTTP 503,pending,0.7270663498341885
+adaptive,0.0,rate_burst-096,1,HTTP 429,pending,2.0399691384813345
+adaptive,0.0,rate_burst-152,1,HTTP 429,pending,2.649403026456457
+adaptive,0.0,rate_burst-076,1,HTTP 429,pending,2.7068915514802785
+adaptive,0.0,malformed_hint-026,1,HTTP 503 (invalid header),pending,0.9658951865730903
+adaptive,0.0,rate_burst-034,1,HTTP 429,pending,2.348127714646381
+adaptive,0.0,rate_burst-036,1,HTTP 429,pending,2.7539496090365025
+adaptive,0.0,outage_hint-099,1,HTTP 503,pending,12.424907118630994
+adaptive,0.0,outage_hint-041,1,HTTP 503,pending,10.29601024298879
+adaptive,0.0,rate_burst-108,1,HTTP 429,pending,2.7306105941242267
+adaptive,0.0,rate_burst-114,1,HTTP 429,pending,2.93583669195511
+adaptive,0.0,rate_burst-024,1,HTTP 429,pending,2.9084414636016396
+adaptive,0.0,permanent_400-023,1,HTTP 400,dead,
+adaptive,0.0,rate_burst-027,1,HTTP 429,pending,2.065551612265022
+adaptive,0.0,rate_burst-099,1,HTTP 429,pending,2.6448399287450517
+adaptive,0.0,rate_burst-121,1,HTTP 429,pending,2.5783697769623446
+adaptive,0.0,outage_hint-014,1,HTTP 503,pending,8.350711675861175
+adaptive,0.0,rate_burst-159,1,HTTP 429,pending,2.711033115321989
+adaptive,0.0,rate_burst-081,1,HTTP 429,pending,2.331239821584768
+adaptive,0.0,timeout_after_apply-029,1,Timeout after receiver applied,pending,0.6279673847705273
+adaptive,0.0,rate_burst-008,1,HTTP 429,pending,2.025568287354969
+adaptive,0.0,rate_burst-030,1,HTTP 429,pending,2.35158530241655
+adaptive,0.0,rate_burst-163,1,HTTP 429,pending,2.8371932639178605
+adaptive,0.0,rate_burst-178,1,HTTP 429,pending,2.7543903579366864
+adaptive,0.0,rate_burst-115,1,HTTP 429,pending,2.066572858907393
+adaptive,0.0,healthy-036,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-157,1,HTTP 429,pending,2.678357120420549
+adaptive,0.0,rate_burst-120,1,HTTP 429,pending,2.45958427350336
+adaptive,0.0,rate_burst-116,1,HTTP 429,pending,2.0876236058499713
+adaptive,0.0,rate_burst-040,1,HTTP 429,pending,2.8008526311803315
+adaptive,0.0,timeout_after_apply-031,1,Timeout after receiver applied,pending,0.9620126129362656
+adaptive,0.0,rate_burst-155,1,HTTP 429,pending,2.7317719175017334
+adaptive,0.0,outage_hint-002,1,HTTP 503,pending,12.884824378755935
+adaptive,0.0,rate_burst-119,1,HTTP 429,pending,2.953332035934939
+adaptive,0.0,rate_burst-174,1,HTTP 429,pending,2.1522722276505157
+adaptive,0.0,rate_burst-093,1,HTTP 429,pending,2.9307490899281876
+adaptive,0.0,rate_burst-071,1,HTTP 429,pending,2.793954460222916
+adaptive,0.0,rate_burst-128,1,HTTP 429,pending,2.645593232233344
+adaptive,0.0,malformed_hint-035,1,HTTP 503 (invalid header),pending,0.7261992284794532
+adaptive,0.0,rate_burst-065,1,HTTP 429,pending,2.7915122888555697
+adaptive,0.0,outage_hint-067,1,HTTP 503,pending,8.608704230155853
+adaptive,0.0,rate_burst-068,1,HTTP 429,pending,2.7148433475673777
+adaptive,0.0,rate_burst-001,1,HTTP 429,pending,2.218783909982542
+adaptive,0.0,rate_burst-072,1,HTTP 429,pending,2.073219381324897
+adaptive,0.0,permanent_400-025,1,HTTP 400,dead,
+adaptive,0.0,malformed_hint-030,1,HTTP 503 (invalid header),pending,0.6259170166239142
+adaptive,0.0,permanent_400-004,1,HTTP 400,dead,
+adaptive,0.0,rate_burst-058,1,HTTP 429,pending,2.068170007877317
+adaptive,0.0,rate_burst-172,1,HTTP 429,pending,2.456245485428208
+adaptive,0.0,outage_hint-073,1,HTTP 503,pending,10.065643357015526
+adaptive,0.0,rate_burst-140,1,HTTP 429,pending,2.5536882114162878
+adaptive,0.0,malformed_hint-019,1,HTTP 503 (invalid header),pending,0.751382837209124
+adaptive,0.0,permanent_400-026,1,HTTP 400,dead,
+adaptive,0.0,rate_burst-136,1,HTTP 429,pending,2.639834458080998
+adaptive,0.0,rate_burst-052,1,HTTP 429,pending,2.728349635089163
+adaptive,0.0,rate_burst-082,1,HTTP 429,pending,2.4123643926230436
+adaptive,0.0,rate_burst-062,1,HTTP 429,pending,2.4870354268400634
+adaptive,0.0,rate_burst-033,1,HTTP 429,pending,2.114403508263708
+adaptive,0.0,outage_hint-051,1,HTTP 503,pending,10.044015414587253
+adaptive,0.0,outage_hint-087,1,HTTP 503,pending,9.289021952418453
+adaptive,0.0,rate_burst-086,1,HTTP 429,pending,2.6101950554604554
+adaptive,0.0,timeout_after_apply-030,1,Timeout after receiver applied,pending,0.9982960115587928
+adaptive,0.0,rate_burst-088,1,HTTP 429,pending,2.583128477505736
+adaptive,0.0,rate_burst-139,1,HTTP 429,pending,2.0407934961098952
+adaptive,0.0,rate_burst-003,1,HTTP 429,pending,2.1071231607998584
+adaptive,0.0,rate_burst-173,1,HTTP 429,pending,2.9966067969249197
+adaptive,0.0,rate_burst-037,1,HTTP 429,pending,2.60468541460923
+adaptive,0.0,outage_hint-082,1,HTTP 503,pending,10.16875758921457
+adaptive,0.0,healthy-018,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-009,1,HTTP 429,pending,2.4460088463227447
+adaptive,0.0,rate_burst-177,1,HTTP 429,pending,2.0267733571836435
+adaptive,0.0,rate_burst-135,1,HTTP 429,pending,2.6251744130010373
+adaptive,0.0,rate_burst-025,1,HTTP 429,pending,2.945873607267547
+adaptive,0.0,outage_hint-044,1,HTTP 503,pending,9.494967266564869
+adaptive,0.0,rate_burst-150,1,HTTP 429,pending,2.775621068387438
+adaptive,0.0,rate_burst-016,1,HTTP 429,pending,2.894835945462077
+adaptive,0.0,rate_burst-137,1,HTTP 429,pending,2.350516567658614
+adaptive,0.0,timeout_after_apply-035,1,Timeout after receiver applied,pending,0.8550608186489322
+adaptive,0.0,rate_burst-044,1,HTTP 429,pending,2.460328808985795
+adaptive,0.0,outage_hint-011,1,HTTP 503,pending,10.799432929857607
+adaptive,0.0,rate_burst-005,1,HTTP 429,pending,2.0273285328470085
+adaptive,0.0,rate_burst-004,1,HTTP 429,pending,2.525148418244306
+adaptive,0.0,rate_burst-064,1,HTTP 429,pending,2.502524107161496
+adaptive,0.0,outage_hint-089,1,HTTP 503,pending,11.605341727660717
+adaptive,0.0,rate_burst-179,1,HTTP 429,pending,2.2889018829722434
+adaptive,0.0,rate_burst-171,1,HTTP 429,pending,2.2643475678428477
+adaptive,0.0,rate_burst-138,1,HTTP 429,pending,2.156926127772275
+adaptive,0.0,healthy-003,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-143,1,HTTP 429,pending,2.9502826599317338
+adaptive,0.0,rate_burst-083,1,HTTP 429,pending,2.3363908359386243
+adaptive,0.0,timeout_after_apply-009,1,Timeout after receiver applied,pending,0.507355707006183
+adaptive,0.0,permanent_503-019,1,HTTP 503,pending,0.7751110334675472
+adaptive,0.0,rate_burst-133,1,HTTP 429,pending,2.7302215167184762
+adaptive,0.0,rate_burst-094,1,HTTP 429,pending,2.360322806487299
+adaptive,0.0,rate_burst-015,1,HTTP 429,pending,2.106039886368093
+adaptive,0.0,rate_burst-026,1,HTTP 429,pending,2.077465525624289
+adaptive,0.0,rate_burst-018,1,HTTP 429,pending,2.5552292103478704
+adaptive,0.0,rate_burst-167,1,HTTP 429,pending,2.780574128515893
+adaptive,0.0,rate_burst-168,1,HTTP 429,pending,2.03105502319624
+adaptive,0.0,rate_burst-032,1,HTTP 429,pending,2.9889074608496533
+adaptive,0.0,rate_burst-085,1,HTTP 429,pending,2.3626993948982635
+adaptive,0.0,rate_burst-042,1,HTTP 429,pending,2.2921900108129525
+adaptive,0.0,rate_burst-131,1,HTTP 429,pending,2.935471332308777
+adaptive,0.0,rate_burst-100,1,HTTP 429,pending,2.018985974940402
+adaptive,0.0,outage_hint-026,1,HTTP 503,pending,10.682684998437972
+adaptive,0.0,outage_hint-072,1,HTTP 503,pending,10.906764257365387
+adaptive,0.0,malformed_hint-017,1,HTTP 503 (invalid header),pending,0.743996067422474
+adaptive,0.0,healthy-016,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-147,1,HTTP 429,pending,2.521150461065436
+adaptive,0.0,rate_burst-125,1,HTTP 429,pending,2.4842767813106255
+adaptive,0.0,rate_burst-097,1,HTTP 429,pending,2.2013763329354816
+adaptive,0.0,malformed_hint-032,1,HTTP 503 (invalid header),pending,0.993175667464829
+adaptive,0.0,rate_burst-087,1,HTTP 429,pending,2.0099338326117397
+adaptive,0.0,rate_burst-095,1,HTTP 429,pending,2.76081409738552
+adaptive,0.0,rate_burst-049,1,HTTP 429,pending,2.0318023482801406
+adaptive,0.0,permanent_503-005,1,HTTP 503,pending,0.6923750739836356
+adaptive,0.0,rate_burst-017,1,HTTP 429,pending,2.7614817415958983
+adaptive,0.0,long_retry_hint-009,1,HTTP 429,dead,
+adaptive,0.0,timeout_after_apply-017,1,Timeout after receiver applied,pending,0.6495004585054143
+adaptive,0.0,outage_hint-013,1,HTTP 503,pending,8.794545398783184
+adaptive,0.0,rate_burst-050,1,HTTP 429,pending,2.9788105817218207
+adaptive,0.0,timeout_after_apply-044,1,Timeout after receiver applied,pending,0.7616700149268112
+adaptive,0.0,rate_burst-007,1,HTTP 429,pending,2.5041977582626114
+adaptive,0.0,rate_burst-090,1,HTTP 429,pending,2.0464432438717846
+adaptive,0.0,rate_burst-010,1,HTTP 429,pending,2.6262424834797855
+adaptive,0.0,outage_hint-043,1,HTTP 503,pending,9.977637432707475
+adaptive,0.0,rate_burst-063,1,HTTP 429,pending,2.1867717328799334
+adaptive,0.0,rate_burst-006,1,HTTP 429,pending,2.747962663302441
+adaptive,0.0,healthy-019,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-102,1,HTTP 429,pending,2.041951829714713
+adaptive,0.0,permanent_400-020,1,HTTP 400,dead,
+adaptive,0.0,outage_hint-047,1,HTTP 503,pending,9.424774593381985
+adaptive,0.0,rate_burst-060,1,HTTP 429,pending,2.9742105087491115
+adaptive,0.0,rate_burst-014,1,HTTP 429,pending,2.2286307090269784
+adaptive,0.0,healthy-005,1,HTTP 200,delivered,
+adaptive,0.0,rate_burst-160,1,HTTP 429,pending,2.334684008146638
+adaptive,0.0,rate_burst-156,1,HTTP 429,pending,2.110628888439498
+adaptive,0.0,rate_burst-031,1,HTTP 429,pending,2.795641321064226
+adaptive,0.0,rate_burst-123,1,HTTP 429,pending,2.768273735500737
+adaptive,0.0,rate_burst-013,1,HTTP 429,pending,2.6080768480349033
+adaptive,0.0,malformed_hint-007,1,HTTP 503 (invalid header),pending,0.7420957411322194
+adaptive,0.0,rate_burst-053,1,HTTP 429,pending,2.0773801065839685
+adaptive,0.0,rate_burst-142,1,HTTP 429,pending,2.438574746104455
+adaptive,0.0,timeout_after_apply-036,1,Timeout after receiver applied,pending,0.7858638528832484
+adaptive,0.0,rate_burst-148,1,HTTP 429,pending,2.5700833932101443
+adaptive,0.0,rate_burst-126,1,HTTP 429,pending,2.3695503664584043
+adaptive,0.0,rate_burst-101,1,HTTP 429,pending,2.577175052145745
+adaptive,0.0,rate_burst-012,1,HTTP 429,pending,2.0819193599666383
+adaptive,0.0,rate_burst-175,1,HTTP 429,pending,2.3999374102266082
+adaptive,0.0,rate_burst-165,1,HTTP 429,pending,2.0007001974414758
+adaptive,0.0,rate_burst-022,1,HTTP 429,pending,2.01552405089341
+adaptive,0.0,malformed_hint-006,1,HTTP 503 (invalid header),pending,0.6086992764538329
+adaptive,0.0,rate_burst-023,1,HTTP 429,pending,2.561038995922947
+adaptive,0.0,rate_burst-132,1,HTTP 429,pending,2.471073631519452
+adaptive,0.0,rate_burst-080,1,HTTP 429,pending,2.5353703058677057
+adaptive,0.0,rate_burst-075,1,HTTP 429,pending,2.615560125965178
+adaptive,0.0,rate_burst-107,1,HTTP 429,pending,2.8978851657657145
+adaptive,0.0,rate_burst-153,1,HTTP 429,pending,2.100304225351156
+adaptive,0.0,rate_burst-079,1,HTTP 429,pending,2.098355572583067
+adaptive,0.0,rate_burst-084,1,HTTP 429,pending,2.4280220358806823
+adaptive,0.0,malformed_hint-016,1,HTTP 503 (invalid header),pending,0.6670044211214129
+adaptive,0.0,rate_burst-127,1,HTTP 429,pending,2.8231641151207354
+adaptive,0.0,long_retry_hint-006,1,HTTP 429,dead,
+adaptive,0.0,timeout_after_apply-010,1,Timeout after receiver applied,pending,0.9005965977900974
+adaptive,0.0,permanent_503-000,1,HTTP 503,pending,0.8165917271874159
+adaptive,0.0,rate_burst-039,1,HTTP 429,pending,2.2667197418039575
+adaptive,0.0,permanent_400-024,1,HTTP 400,dead,
+adaptive,0.0,rate_burst-048,1,HTTP 429,pending,2.4992796673781363
+adaptive,0.0,rate_burst-124,1,HTTP 429,pending,2.0530165200729753
+adaptive,0.0,rate_burst-176,1,HTTP 429,pending,2.7992283855567104
+adaptive,0.0,permanent_400-015,1,HTTP 400,dead,
+adaptive,0.0,rate_burst-134,1,HTTP 429,pending,2.5380092062714086
+adaptive,0.0,rate_burst-104,1,HTTP 429,pending,2.772790695165341
+adaptive,0.0,permanent_503-011,1,HTTP 503,pending,0.5149286723405271
+adaptive,0.0,permanent_400-018,1,HTTP 400,dead,
+adaptive,0.0,outage_hint-045,1,HTTP 503,pending,9.25341167839498
+adaptive,0.0,timeout_after_apply-005,1,Timeout after receiver applied,pending,0.934328975462802
+adaptive,0.0,outage_hint-097,1,HTTP 503,pending,9.553497695271538
+adaptive,0.500988723934906,timeout_after_apply-012,2,HTTP 200 (already applied),delivered,
+adaptive,0.507355707006183,timeout_after_apply-009,2,HTTP 200 (already applied),delivered,
+adaptive,0.5149286723405271,permanent_503-011,2,HTTP 503,pending,2.039243665851731
+adaptive,0.5726402752285921,malformed_hint-005,2,HTTP 503 (invalid header),pending,2.445938378965693
+adaptive,0.6086992764538329,malformed_hint-006,2,HTTP 503 (invalid header),pending,2.1111288234821237
+adaptive,0.6244452111288241,malformed_hint-020,2,HTTP 503 (invalid header),pending,1.6953419909528222
+adaptive,0.6259170166239142,malformed_hint-030,2,HTTP 503 (invalid header),pending,1.7595404101777175
+adaptive,0.6279673847705273,timeout_after_apply-029,2,HTTP 200 (already applied),delivered,
+adaptive,0.6428621942249612,permanent_503-024,2,HTTP 503,pending,1.8819035237088664
+adaptive,0.6495004585054143,timeout_after_apply-017,2,HTTP 200 (already applied),delivered,
+adaptive,0.6514379877818165,malformed_hint-039,2,HTTP 503 (invalid header),pending,2.113781409676172
+adaptive,0.6581292183149772,timeout_after_apply-048,2,HTTP 200 (already applied),delivered,
+adaptive,0.6591986950807069,permanent_503-009,2,HTTP 503,pending,1.7922737259021306
+adaptive,0.6670044211214129,malformed_hint-016,2,HTTP 503 (invalid header),pending,2.301236539564665
+adaptive,0.667870835105258,timeout_after_apply-006,2,HTTP 200 (already applied),delivered,
+adaptive,0.6752110842279315,timeout_after_apply-041,2,HTTP 200 (already applied),delivered,
+adaptive,0.6774787786254344,timeout_after_apply-028,2,HTTP 200 (already applied),delivered,
+adaptive,0.6923750739836356,permanent_503-005,2,HTTP 503,pending,2.5069769129393364
+adaptive,0.7091705979472573,timeout_after_apply-038,2,HTTP 200 (already applied),delivered,
+adaptive,0.7261992284794532,malformed_hint-035,2,HTTP 503 (invalid header),pending,2.499122750548884
+adaptive,0.7270663498341885,permanent_503-017,2,HTTP 503,pending,1.9555167636710387
+adaptive,0.7345788454039472,timeout_after_apply-026,2,HTTP 200 (already applied),delivered,
+adaptive,0.7420957411322194,malformed_hint-007,2,HTTP 503 (invalid header),pending,1.7573002320501705
+adaptive,0.743996067422474,malformed_hint-017,2,HTTP 503 (invalid header),pending,1.991595921674262
+adaptive,0.751382837209124,malformed_hint-019,2,HTTP 503 (invalid header),pending,1.8420958603331417
+adaptive,0.7616700149268112,timeout_after_apply-044,2,HTTP 200 (already applied),delivered,
+adaptive,0.763156117389964,permanent_503-010,2,HTTP 503,pending,2.7020626624712767
+adaptive,0.7751110334675472,permanent_503-019,2,HTTP 503,pending,2.412857882956933
+adaptive,0.7858638528832484,timeout_after_apply-036,2,HTTP 200 (already applied),delivered,
+adaptive,0.8165917271874159,permanent_503-000,2,HTTP 503,pending,1.9749190178888407
+adaptive,0.8550608186489322,timeout_after_apply-035,2,HTTP 200 (already applied),delivered,
+adaptive,0.88843580310095,timeout_after_apply-004,2,HTTP 200 (already applied),delivered,
+adaptive,0.8890839224215975,timeout_after_apply-015,2,HTTP 200 (already applied),delivered,
+adaptive,0.9005965977900974,timeout_after_apply-010,2,HTTP 200 (already applied),delivered,
+adaptive,0.934328975462802,timeout_after_apply-005,2,HTTP 200 (already applied),delivered,
+adaptive,0.9574750776084533,timeout_after_apply-052,2,HTTP 200 (already applied),delivered,
+adaptive,0.9612222306415608,permanent_503-013,2,HTTP 503,pending,2.289908922949058
+adaptive,0.9620126129362656,timeout_after_apply-031,2,HTTP 200 (already applied),delivered,
+adaptive,0.9658951865730903,malformed_hint-026,2,HTTP 503 (invalid header),pending,2.099852094056218
+adaptive,0.9810401302636976,permanent_503-002,2,HTTP 503,pending,2.6487065783996773
+adaptive,0.993175667464829,malformed_hint-032,2,HTTP 503 (invalid header),pending,2.4448001260804726
+adaptive,0.9982960115587928,timeout_after_apply-030,2,HTTP 200 (already applied),delivered,
+adaptive,1.0,healthy-026,1,HTTP 200,delivered,
+adaptive,1.0,timeout_after_apply-037,1,Timeout after receiver applied,pending,1.8565907283698435
+adaptive,1.0,healthy-013,1,HTTP 200,delivered,
+adaptive,1.0,permanent_400-021,1,HTTP 400,dead,
+adaptive,1.0,outage_hint-032,1,HTTP 503,pending,10.043356696069734
+adaptive,1.0,outage_hint-039,1,HTTP 503,pending,10.91156945110983
+adaptive,1.0,permanent_400-013,1,HTTP 400,dead,
+adaptive,1.0,outage_hint-094,1,HTTP 503,pending,9.97729139369645
+adaptive,1.0,timeout_after_apply-046,1,Timeout after receiver applied,pending,1.5700587394892067
+adaptive,1.0,timeout_after_apply-021,1,Timeout after receiver applied,pending,1.9408384700526158
+adaptive,1.0,healthy-030,1,HTTP 200,delivered,
+adaptive,1.0,permanent_503-018,1,HTTP 503,pending,1.632463662161585
+adaptive,1.0,permanent_503-016,1,HTTP 503,pending,1.7643155698160062
+adaptive,1.0,healthy-035,1,HTTP 200,delivered,
+adaptive,1.0,outage_hint-020,1,HTTP 503,pending,11.830635256961873
+adaptive,1.0,timeout_after_apply-014,1,Timeout after receiver applied,pending,1.9452193607030777
+adaptive,1.0,healthy-006,1,HTTP 200,delivered,
+adaptive,1.0,healthy-033,1,HTTP 200,delivered,
+adaptive,1.0,outage_hint-050,1,HTTP 503,pending,11.475675533526013
+adaptive,1.0,malformed_hint-012,1,HTTP 503 (invalid header),pending,1.627901537767687
+adaptive,1.0,healthy-020,1,HTTP 200,delivered,
+adaptive,1.0,timeout_after_apply-032,1,Timeout after receiver applied,pending,1.5526416304200081
+adaptive,1.0,outage_hint-019,1,HTTP 503,pending,13.997378222804922
+adaptive,1.0,long_retry_hint-014,1,HTTP 429,dead,
+adaptive,1.0,timeout_after_apply-024,1,Timeout after receiver applied,pending,1.6019181700459844
+adaptive,1.0,outage_hint-033,1,HTTP 503,pending,9.627690394002077
+adaptive,1.0,outage_hint-096,1,HTTP 503,pending,12.040606801332723
+adaptive,1.0,malformed_hint-034,1,HTTP 503 (invalid header),pending,1.8211297695448592
+adaptive,1.0,malformed_hint-008,1,HTTP 503 (invalid header),pending,1.9661569900576255
+adaptive,1.0,healthy-031,1,HTTP 200,delivered,
+adaptive,1.0,healthy-023,1,HTTP 200,delivered,
+adaptive,1.0,healthy-029,1,HTTP 200,delivered,
+adaptive,1.0,outage_hint-046,1,HTTP 503,pending,10.561159539923715
+adaptive,1.0,outage_hint-017,1,HTTP 503,pending,13.264145438086894
+adaptive,1.0,malformed_hint-038,1,HTTP 503 (invalid header),pending,1.5651743667904818
+adaptive,1.0,long_retry_hint-000,1,HTTP 429,dead,
+adaptive,1.0,healthy-001,1,HTTP 200,delivered,
+adaptive,1.0,healthy-027,1,HTTP 200,delivered,
+adaptive,1.0,permanent_400-006,1,HTTP 400,dead,
+adaptive,1.0,timeout_after_apply-055,1,Timeout after receiver applied,pending,1.7113508116432523
+adaptive,1.0,permanent_400-000,1,HTTP 400,dead,
+adaptive,1.0,outage_hint-001,1,HTTP 503,pending,13.446548158645045
+adaptive,1.0,healthy-040,1,HTTP 200,delivered,
+adaptive,1.0,outage_hint-062,1,HTTP 503,pending,9.391823023821154
+adaptive,1.0,outage_hint-048,1,HTTP 503,pending,9.81987483930428
+adaptive,1.0,malformed_hint-004,1,HTTP 503 (invalid header),pending,1.8539344557113437
+adaptive,1.0,malformed_hint-037,1,HTTP 503 (invalid header),pending,1.8130750655906456
+adaptive,1.0,outage_hint-037,1,HTTP 503,pending,10.269938411161187
+adaptive,1.0,timeout_after_apply-040,1,Timeout after receiver applied,pending,1.7867940549911532
+adaptive,1.0,outage_hint-065,1,HTTP 503,pending,12.443819496847649
+adaptive,1.0,healthy-043,1,HTTP 200,delivered,
+adaptive,1.0,malformed_hint-002,1,HTTP 503 (invalid header),pending,1.6463973610025113
+adaptive,1.0,permanent_400-009,1,HTTP 400,dead,
+adaptive,1.0,permanent_503-007,1,HTTP 503,pending,1.9687351731524827
+adaptive,1.0,permanent_400-028,1,HTTP 400,dead,
+adaptive,1.0,outage_hint-049,1,HTTP 503,pending,11.661937878499725
+adaptive,1.0,long_retry_hint-004,1,HTTP 429,dead,
+adaptive,1.0,malformed_hint-024,1,HTTP 503 (invalid header),pending,1.718800372176065
+adaptive,1.0,outage_hint-088,1,HTTP 503,pending,13.827815043473933
+adaptive,1.0,healthy-025,1,HTTP 200,delivered,
+adaptive,1.0,outage_hint-023,1,HTTP 503,pending,9.936997239322507
+adaptive,1.0,permanent_400-029,1,HTTP 400,dead,
+adaptive,1.0,healthy-049,1,HTTP 200,delivered,
+adaptive,1.0,timeout_after_apply-050,1,Timeout after receiver applied,pending,1.7374367117928151
+adaptive,1.0,malformed_hint-025,1,HTTP 503 (invalid header),pending,1.8654643959764385
+adaptive,1.0,timeout_after_apply-011,1,Timeout after receiver applied,pending,1.8049522922233134
+adaptive,1.0,outage_hint-038,1,HTTP 503,pending,10.387091152830934
+adaptive,1.0,outage_hint-083,1,HTTP 503,pending,9.09365080814251
+adaptive,1.0,outage_hint-012,1,HTTP 503,pending,10.575769552373547
+adaptive,1.0,outage_hint-055,1,HTTP 503,pending,9.36027370486771
+adaptive,1.0,permanent_503-014,1,HTTP 503,pending,1.7069287882175606
+adaptive,1.0,outage_hint-040,1,HTTP 503,pending,9.36422377930393
+adaptive,1.0,timeout_after_apply-049,1,Timeout after receiver applied,pending,1.8778310731842103
+adaptive,1.0,timeout_after_apply-047,1,Timeout after receiver applied,pending,1.7028929759254818
+adaptive,1.0,permanent_503-022,1,HTTP 503,pending,1.9023136292850262
+adaptive,1.0,malformed_hint-000,1,HTTP 503 (invalid header),pending,1.8136262930369584
+adaptive,1.0,malformed_hint-027,1,HTTP 503 (invalid header),pending,1.6964937543974332
+adaptive,1.0,healthy-007,1,HTTP 200,delivered,
+adaptive,1.0,permanent_400-008,1,HTTP 400,dead,
+adaptive,1.0,permanent_503-008,1,HTTP 503,pending,1.5189585409562882
+adaptive,1.0,outage_hint-034,1,HTTP 503,pending,9.528331392005718
+adaptive,1.0,healthy-004,1,HTTP 200,delivered,
+adaptive,1.0,healthy-042,1,HTTP 200,delivered,
+adaptive,1.0,long_retry_hint-007,1,HTTP 429,dead,
+adaptive,1.0,healthy-012,1,HTTP 200,delivered,
+adaptive,1.0,healthy-032,1,HTTP 200,delivered,
+adaptive,1.0,permanent_400-022,1,HTTP 400,dead,
+adaptive,1.0,permanent_503-012,1,HTTP 503,pending,1.6786272301799918
+adaptive,1.0,long_retry_hint-008,1,HTTP 429,dead,
+adaptive,1.0,outage_hint-029,1,HTTP 503,pending,9.424185835229602
+adaptive,1.0,outage_hint-056,1,HTTP 503,pending,10.198668061141534
+adaptive,1.0,outage_hint-027,1,HTTP 503,pending,9.100589887713545
+adaptive,1.0,timeout_after_apply-008,1,Timeout after receiver applied,pending,1.9596956694765122
+adaptive,1.0,healthy-000,1,HTTP 200,delivered,
+adaptive,1.0,timeout_after_apply-053,1,Timeout after receiver applied,pending,1.6844220247683235
+adaptive,1.0,permanent_400-003,1,HTTP 400,dead,
+adaptive,1.0,permanent_400-027,1,HTTP 400,dead,
+adaptive,1.0,timeout_after_apply-020,1,Timeout after receiver applied,pending,1.804790797381094
+adaptive,1.0,malformed_hint-001,1,HTTP 503 (invalid header),pending,1.8678186257885891
+adaptive,1.0,timeout_after_apply-034,1,Timeout after receiver applied,pending,1.6620454525978787
+adaptive,1.0,outage_hint-036,1,HTTP 503,pending,11.463952888889853
+adaptive,1.0,outage_hint-030,1,HTTP 503,pending,9.503583702926681
+adaptive,1.0,timeout_after_apply-057,1,Timeout after receiver applied,pending,1.565995988259043
+adaptive,1.0,outage_hint-077,1,HTTP 503,pending,9.32775930769157
+adaptive,1.0,permanent_400-016,1,HTTP 400,dead,
+adaptive,1.0,healthy-021,1,HTTP 200,delivered,
+adaptive,1.5189585409562882,permanent_503-008,2,HTTP 503,pending,3.257157907792926
+adaptive,1.5526416304200081,timeout_after_apply-032,2,HTTP 200 (already applied),delivered,
+adaptive,1.5651743667904818,malformed_hint-038,2,HTTP 503 (invalid header),pending,2.6108826855865575
+adaptive,1.565995988259043,timeout_after_apply-057,2,HTTP 200 (already applied),delivered,
+adaptive,1.5700587394892067,timeout_after_apply-046,2,HTTP 200 (already applied),delivered,
+adaptive,1.6019181700459844,timeout_after_apply-024,2,HTTP 200 (already applied),delivered,
+adaptive,1.627901537767687,malformed_hint-012,2,HTTP 503 (invalid header),pending,3.3487528437405434
+adaptive,1.632463662161585,permanent_503-018,2,HTTP 503,pending,2.676376111162285
+adaptive,1.6463973610025113,malformed_hint-002,2,HTTP 503 (invalid header),pending,2.9743023788348064
+adaptive,1.6620454525978787,timeout_after_apply-034,2,HTTP 200 (already applied),delivered,
+adaptive,1.6786272301799918,permanent_503-012,2,HTTP 503,pending,2.9055979259897917
+adaptive,1.6844220247683235,timeout_after_apply-053,2,HTTP 200 (already applied),delivered,
+adaptive,1.6953419909528222,malformed_hint-020,3,HTTP 503 (invalid header),pending,3.860791040057027
+adaptive,1.6964937543974332,malformed_hint-027,2,HTTP 503 (invalid header),pending,3.10279183150325
+adaptive,1.7028929759254818,timeout_after_apply-047,2,HTTP 200 (already applied),delivered,
+adaptive,1.7069287882175606,permanent_503-014,2,HTTP 503,pending,2.9143785400680904
+adaptive,1.7113508116432523,timeout_after_apply-055,2,HTTP 200 (already applied),delivered,
+adaptive,1.718800372176065,malformed_hint-024,2,HTTP 503 (invalid header),pending,3.6901092791619043
+adaptive,1.7374367117928151,timeout_after_apply-050,2,HTTP 200 (already applied),delivered,
+adaptive,1.7573002320501705,malformed_hint-007,3,HTTP 503 (invalid header),pending,4.636699636939245
+adaptive,1.7595404101777175,malformed_hint-030,3,HTTP 503 (invalid header),pending,4.883635427047121
+adaptive,1.7643155698160062,permanent_503-016,2,HTTP 503,pending,2.847377528131987
+adaptive,1.7867940549911532,timeout_after_apply-040,2,HTTP 200 (already applied),delivered,
+adaptive,1.7922737259021306,permanent_503-009,3,HTTP 503,pending,4.371299033999518
+adaptive,1.804790797381094,timeout_after_apply-020,2,HTTP 200 (already applied),delivered,
+adaptive,1.8049522922233134,timeout_after_apply-011,2,HTTP 200 (already applied),delivered,
+adaptive,1.8130750655906456,malformed_hint-037,2,HTTP 503 (invalid header),pending,2.840677800301952
+adaptive,1.8136262930369584,malformed_hint-000,2,HTTP 503 (invalid header),pending,3.0623248876235953
+adaptive,1.8211297695448592,malformed_hint-034,2,HTTP 503 (invalid header),pending,3.257596608818922
+adaptive,1.8420958603331417,malformed_hint-019,3,HTTP 503 (invalid header),pending,4.958801458523942
+adaptive,1.8539344557113437,malformed_hint-004,2,HTTP 503 (invalid header),pending,3.6923334751275028
+adaptive,1.8565907283698435,timeout_after_apply-037,2,HTTP 200 (already applied),delivered,
+adaptive,1.8654643959764385,malformed_hint-025,2,HTTP 503 (invalid header),pending,3.3479590849275676
+adaptive,1.8678186257885891,malformed_hint-001,2,HTTP 503 (invalid header),pending,3.2518486142114806
+adaptive,1.8778310731842103,timeout_after_apply-049,2,HTTP 200 (already applied),delivered,
+adaptive,1.8819035237088664,permanent_503-024,3,HTTP 503,pending,5.745043727102116
+adaptive,1.9023136292850262,permanent_503-022,2,HTTP 503,pending,3.74812558532042
+adaptive,1.9408384700526158,timeout_after_apply-021,2,HTTP 200 (already applied),delivered,
+adaptive,1.9452193607030777,timeout_after_apply-014,2,HTTP 200 (already applied),delivered,
+adaptive,1.9555167636710387,permanent_503-017,3,HTTP 503,pending,4.724530491243667
+adaptive,1.9596956694765122,timeout_after_apply-008,2,HTTP 200 (already applied),delivered,
+adaptive,1.9661569900576255,malformed_hint-008,2,HTTP 503 (invalid header),pending,3.9123719236943924
+adaptive,1.9687351731524827,permanent_503-007,2,HTTP 503,pending,3.080624507198432
+adaptive,1.9749190178888407,permanent_503-000,3,HTTP 503,pending,5.0537774357488825
+adaptive,1.991595921674262,malformed_hint-017,3,HTTP 503 (invalid header),pending,5.861254424385605
+adaptive,2.0,timeout_after_apply-025,1,Timeout after receiver applied,pending,2.8102731748265875
+adaptive,2.0,long_retry_hint-013,1,HTTP 429,dead,
+adaptive,2.0,healthy-015,1,HTTP 200,delivered,
+adaptive,2.0,outage_hint-093,1,HTTP 503,pending,14.401697078083934
+adaptive,2.0,healthy-002,1,HTTP 200,delivered,
+adaptive,2.0,healthy-028,1,HTTP 200,delivered,
+adaptive,2.0,long_retry_hint-005,1,HTTP 429,dead,
+adaptive,2.0,malformed_hint-036,1,HTTP 503 (invalid header),pending,2.760700243230356
+adaptive,2.0,timeout_after_apply-001,1,Timeout after receiver applied,pending,2.664466240870857
+adaptive,2.0,timeout_after_apply-002,1,Timeout after receiver applied,pending,2.6476097255904985
+adaptive,2.0,outage_hint-090,1,HTTP 503,pending,11.040477577551966
+adaptive,2.0,permanent_503-020,1,HTTP 503,pending,2.616546951367474
+adaptive,2.0,timeout_after_apply-043,1,Timeout after receiver applied,pending,2.564131142078659
+adaptive,2.0,healthy-011,1,HTTP 200,delivered,
+adaptive,2.0,outage_hint-000,1,HTTP 503,pending,10.700115441379767
+adaptive,2.0,outage_hint-053,1,HTTP 503,pending,14.201880663615254
+adaptive,2.0,permanent_503-023,1,HTTP 503,pending,2.590100379191516
+adaptive,2.0,outage_hint-006,1,HTTP 503,pending,14.228108360090062
+adaptive,2.0,healthy-014,1,HTTP 200,delivered,
+adaptive,2.0,outage_hint-079,1,HTTP 503,pending,11.838550525641354
+adaptive,2.0,timeout_after_apply-033,1,Timeout after receiver applied,pending,2.76407595908995
+adaptive,2.0,malformed_hint-009,1,HTTP 503 (invalid header),pending,2.8347701221112285
+adaptive,2.0,timeout_after_apply-003,1,Timeout after receiver applied,pending,2.8355745778481687
+adaptive,2.0,permanent_503-015,1,HTTP 503,pending,2.8847097327259252
+adaptive,2.0,outage_hint-068,1,HTTP 503,pending,14.269411690842313
+adaptive,2.0,outage_hint-081,1,HTTP 503,pending,11.44749623955522
+adaptive,2.0,outage_hint-015,1,HTTP 503,pending,12.39367481509081
+adaptive,2.0,outage_hint-058,1,HTTP 503,pending,10.895926152640218
+adaptive,2.0,permanent_503-006,1,HTTP 503,pending,2.7116074955054854
+adaptive,2.0,permanent_400-007,1,HTTP 400,dead,
+adaptive,2.0,outage_hint-010,1,HTTP 503,pending,11.680167438928942
+adaptive,2.0,healthy-041,1,HTTP 200,delivered,
+adaptive,2.0,permanent_503-001,1,HTTP 503,pending,2.6996845900803166
+adaptive,2.0,timeout_after_apply-019,1,Timeout after receiver applied,pending,2.5048594924132965
+adaptive,2.0,malformed_hint-010,1,HTTP 503 (invalid header),pending,2.803340365207517
+adaptive,2.0,outage_hint-098,1,HTTP 503,pending,13.696824875087565
+adaptive,2.0,timeout_after_apply-051,1,Timeout after receiver applied,pending,2.539202539146279
+adaptive,2.0,permanent_503-021,1,HTTP 503,pending,2.752226975144599
+adaptive,2.0,malformed_hint-033,1,HTTP 503 (invalid header),pending,2.5926822692864944
+adaptive,2.0,malformed_hint-003,1,HTTP 503 (invalid header),pending,2.6401475002572727
+adaptive,2.0,healthy-037,1,HTTP 200,delivered,
+adaptive,2.0,permanent_400-002,1,HTTP 400,dead,
+adaptive,2.0,outage_hint-007,1,HTTP 503,pending,13.921444935018785
+adaptive,2.0,timeout_after_apply-023,1,Timeout after receiver applied,pending,2.698196530521854
+adaptive,2.0,malformed_hint-021,1,HTTP 503 (invalid header),pending,2.7240658913354814
+adaptive,2.0,healthy-047,1,HTTP 200,delivered,
+adaptive,2.0,outage_hint-084,1,HTTP 503,pending,12.244250847811784
+adaptive,2.0,long_retry_hint-012,1,HTTP 429,dead,
+adaptive,2.0,outage_hint-074,1,HTTP 503,pending,10.375457538962099
+adaptive,2.0,outage_hint-052,1,HTTP 503,pending,13.443721825066604
+adaptive,2.0,outage_hint-061,1,HTTP 503,pending,13.111663301596138
+adaptive,2.0,malformed_hint-011,1,HTTP 503 (invalid header),pending,2.729430434449619
+adaptive,2.0,healthy-034,1,HTTP 200,delivered,
+adaptive,2.0,healthy-039,1,HTTP 200,delivered,
+adaptive,2.0,timeout_after_apply-027,1,Timeout after receiver applied,pending,2.6809503566234554
+adaptive,2.0,timeout_after_apply-007,1,Timeout after receiver applied,pending,2.861612836092946
+adaptive,2.0,timeout_after_apply-016,1,Timeout after receiver applied,pending,2.6548827976369527
+adaptive,2.0,outage_hint-086,1,HTTP 503,pending,10.642857596661129
+adaptive,2.0,outage_hint-076,1,HTTP 503,pending,10.786343495388458
+adaptive,2.0,timeout_after_apply-013,1,Timeout after receiver applied,pending,2.9170058215467822
+adaptive,2.0,malformed_hint-014,1,HTTP 503 (invalid header),pending,2.5872420239368825
+adaptive,2.0,outage_hint-070,1,HTTP 503,pending,13.625067523988426
+adaptive,2.0,timeout_after_apply-056,1,Timeout after receiver applied,pending,2.916767261354389
+adaptive,2.0,permanent_400-014,1,HTTP 400,dead,
+adaptive,2.0,malformed_hint-028,1,HTTP 503 (invalid header),pending,2.5218596496768004
+adaptive,2.0,timeout_after_apply-000,1,Timeout after receiver applied,pending,2.9166562946964345
+adaptive,2.0,healthy-024,1,HTTP 200,delivered,
+adaptive,2.0,outage_hint-064,1,HTTP 503,pending,14.42177843921413
+adaptive,2.0,outage_hint-035,1,HTTP 503,pending,10.870662145587627
+adaptive,2.0,permanent_400-005,1,HTTP 400,dead,
+adaptive,2.0,permanent_503-004,1,HTTP 503,pending,2.688879935614379
+adaptive,2.0,malformed_hint-022,1,HTTP 503 (invalid header),pending,2.6270525943922607
+adaptive,2.0,malformed_hint-029,1,HTTP 503 (invalid header),pending,2.525177915192413
+adaptive,2.0,long_retry_hint-001,1,HTTP 429,dead,
+adaptive,2.0,outage_hint-018,1,HTTP 503,pending,10.679995706956067
+adaptive,2.0,malformed_hint-013,1,HTTP 503 (invalid header),pending,2.9747867722297783
+adaptive,2.0,permanent_503-003,1,HTTP 503,pending,2.9006917794039735
+adaptive,2.0,outage_hint-003,1,HTTP 503,pending,11.103285476747397
+adaptive,2.0,outage_hint-054,1,HTTP 503,pending,14.53619261442589
+adaptive,2.0,outage_hint-075,1,HTTP 503,pending,13.947845529439373
+adaptive,2.0,outage_hint-060,1,HTTP 503,pending,10.582940708625665
+adaptive,2.0,permanent_400-017,1,HTTP 400,dead,
+adaptive,2.0,malformed_hint-015,1,HTTP 503 (invalid header),pending,2.6404037752078793
+adaptive,2.0,timeout_after_apply-018,1,Timeout after receiver applied,pending,2.5603762274934345
+adaptive,2.0,permanent_400-011,1,HTTP 400,dead,
+adaptive,2.0,healthy-046,1,HTTP 200,delivered,
+adaptive,2.0,healthy-010,1,HTTP 200,delivered,
+adaptive,2.0,permanent_400-010,1,HTTP 400,dead,
+adaptive,2.0,malformed_hint-031,1,HTTP 503 (invalid header),pending,2.508988158475354
+adaptive,2.0,timeout_after_apply-058,1,Timeout after receiver applied,pending,2.5780482369997806
+adaptive,2.0,healthy-045,1,HTTP 200,delivered,
+adaptive,2.0,timeout_after_apply-039,1,Timeout after receiver applied,pending,2.938948678615969
+adaptive,2.0,outage_hint-004,1,HTTP 503,pending,11.025892775933093
+adaptive,2.0,timeout_after_apply-059,1,Timeout after receiver applied,pending,2.8561263331203897
+adaptive,2.0,malformed_hint-023,1,HTTP 503 (invalid header),pending,2.7050631443384052
+adaptive,2.0,timeout_after_apply-042,1,Timeout after receiver applied,pending,2.6145933764093976
+adaptive,2.0,timeout_after_apply-022,1,Timeout after receiver applied,pending,2.971620719346535
+adaptive,2.0,timeout_after_apply-054,1,Timeout after receiver applied,pending,2.653320079883251
+adaptive,2.0,healthy-008,1,HTTP 200,delivered,
+adaptive,2.0,timeout_after_apply-045,1,Timeout after receiver applied,pending,2.5910177691719287
+adaptive,2.0,outage_hint-080,1,HTTP 503,pending,11.194915249040852
+adaptive,2.0,malformed_hint-018,1,HTTP 503 (invalid header),pending,2.5743197628452466
+adaptive,2.0,healthy-038,1,HTTP 200,delivered,
+adaptive,2.0,outage_hint-078,1,HTTP 503,pending,14.502706274535893
+adaptive,2.0,outage_hint-009,1,HTTP 503,pending,11.254991565912984
+adaptive,2.0007001974414758,rate_burst-165,2,HTTP 200,delivered,
+adaptive,2.0099338326117397,rate_burst-087,2,HTTP 200,delivered,
+adaptive,2.0133258395644673,rate_burst-067,2,HTTP 200,delivered,
+adaptive,2.01552405089341,rate_burst-022,2,HTTP 200,delivered,
+adaptive,2.018985974940402,rate_burst-100,2,HTTP 200,delivered,
+adaptive,2.0203922352068813,rate_burst-028,2,HTTP 200,delivered,
+adaptive,2.025568287354969,rate_burst-008,2,HTTP 200,delivered,
+adaptive,2.0267733571836435,rate_burst-177,2,HTTP 200,delivered,
+adaptive,2.0273285328470085,rate_burst-005,2,HTTP 200,delivered,
+adaptive,2.03105502319624,rate_burst-168,2,HTTP 200,delivered,
+adaptive,2.0318023482801406,rate_burst-049,2,HTTP 429,pending,5.340959342303105
+adaptive,2.039243665851731,permanent_503-011,3,HTTP 503,pending,5.581791423725306
+adaptive,2.0399691384813345,rate_burst-096,2,HTTP 429,pending,4.16544384202027
+adaptive,2.0407934961098952,rate_burst-139,2,HTTP 429,pending,4.696629781683512
+adaptive,2.041951829714713,rate_burst-102,2,HTTP 429,pending,5.5248852840609715
+adaptive,2.0464432438717846,rate_burst-090,2,HTTP 429,pending,4.05503293125911
+adaptive,2.0530165200729753,rate_burst-124,2,HTTP 429,pending,4.412056968952415
+adaptive,2.065551612265022,rate_burst-027,2,HTTP 429,pending,4.381542445600193
+adaptive,2.066572858907393,rate_burst-115,2,HTTP 429,pending,4.945002671070122
+adaptive,2.068170007877317,rate_burst-058,2,HTTP 429,pending,5.604242103834816
+adaptive,2.073219381324897,rate_burst-072,2,HTTP 429,pending,6.003349728206277
+adaptive,2.0773801065839685,rate_burst-053,2,HTTP 429,pending,4.95278927618952
+adaptive,2.077465525624289,rate_burst-026,2,HTTP 429,pending,6.009713652445042
+adaptive,2.0819193599666383,rate_burst-012,2,HTTP 429,pending,5.172288680890821
+adaptive,2.0876236058499713,rate_burst-116,2,HTTP 429,pending,4.279790800157306
+adaptive,2.088117182377344,rate_burst-144,2,HTTP 429,pending,4.870542797100212
+adaptive,2.098355572583067,rate_burst-079,2,HTTP 429,pending,5.716476618109944
+adaptive,2.099852094056218,malformed_hint-026,3,HTTP 200,delivered,
+adaptive,2.100304225351156,rate_burst-153,2,HTTP 429,pending,5.258409645124679
+adaptive,2.106039886368093,rate_burst-015,2,HTTP 429,pending,5.608705291386208
+adaptive,2.1071231607998584,rate_burst-003,2,HTTP 429,pending,6.010707857793938
+adaptive,2.110628888439498,rate_burst-156,2,HTTP 429,pending,5.410384676208716
+adaptive,2.1111288234821237,malformed_hint-006,3,HTTP 200,delivered,
+adaptive,2.113781409676172,malformed_hint-039,3,HTTP 200,delivered,
+adaptive,2.1142925875277805,rate_burst-046,2,HTTP 429,pending,4.932235583231041
+adaptive,2.114403508263708,rate_burst-033,2,HTTP 429,pending,5.216834436969347
+adaptive,2.1375990570727104,rate_burst-154,2,HTTP 429,pending,5.53294184351405
+adaptive,2.1432621146883633,rate_burst-073,2,HTTP 429,pending,5.75348565075409
+adaptive,2.148192675662966,rate_burst-145,2,HTTP 429,pending,4.733549899478713
+adaptive,2.1522722276505157,rate_burst-174,2,HTTP 429,pending,4.476788962175764
+adaptive,2.156926127772275,rate_burst-138,2,HTTP 429,pending,5.051911575273783
+adaptive,2.157681254051882,rate_burst-158,2,HTTP 429,pending,4.510098284889568
+adaptive,2.1867717328799334,rate_burst-063,2,HTTP 429,pending,5.376827743937384
+adaptive,2.1956387319441495,rate_burst-141,2,HTTP 429,pending,4.3506132984588834
+adaptive,2.2013763329354816,rate_burst-097,2,HTTP 429,pending,5.7727956494779775
+adaptive,2.218783909982542,rate_burst-001,2,HTTP 429,pending,5.457556601567312
+adaptive,2.2258773752208367,rate_burst-054,2,HTTP 429,pending,5.4166597377153405
+adaptive,2.2286307090269784,rate_burst-014,2,HTTP 429,pending,6.1765827961093525
+adaptive,2.2427935951759466,rate_burst-109,2,HTTP 429,pending,5.420306786728289
+adaptive,2.2643475678428477,rate_burst-171,2,HTTP 429,pending,4.5659033296759555
+adaptive,2.2667197418039575,rate_burst-039,2,HTTP 429,pending,4.7445133233233125
+adaptive,2.2859305902817155,rate_burst-038,2,HTTP 429,pending,6.233710399563432
+adaptive,2.2889018829722434,rate_burst-179,2,HTTP 429,pending,6.025217737208854
+adaptive,2.289908922949058,permanent_503-013,3,HTTP 503,pending,4.798495581530073
+adaptive,2.2921900108129525,rate_burst-042,2,HTTP 429,pending,5.516573090422453
+adaptive,2.301236539564665,malformed_hint-016,3,HTTP 200,delivered,
+adaptive,2.3034141309103333,rate_burst-103,2,HTTP 429,pending,6.188743059426514
+adaptive,2.303734989584333,rate_burst-151,2,HTTP 429,pending,4.368788001661376
+adaptive,2.3048232030216558,rate_burst-169,2,HTTP 429,pending,5.522169025868456
+adaptive,2.3302476277227213,rate_burst-021,2,HTTP 429,pending,5.311259217005874
+adaptive,2.331239821584768,rate_burst-081,2,HTTP 429,pending,5.389528739415374
+adaptive,2.334684008146638,rate_burst-160,2,HTTP 429,pending,5.860757309269729
+adaptive,2.3363908359386243,rate_burst-083,2,HTTP 429,pending,4.9161836464872595
+adaptive,2.3435162676810934,rate_burst-149,2,HTTP 429,pending,6.0150915143950225
+adaptive,2.348127714646381,rate_burst-034,2,HTTP 429,pending,6.1980642150351395
+adaptive,2.350516567658614,rate_burst-137,2,HTTP 429,pending,5.665222105112068
+adaptive,2.35158530241655,rate_burst-030,2,HTTP 429,pending,6.325216409400925
+adaptive,2.360322806487299,rate_burst-094,2,HTTP 429,pending,6.336859308218911
+adaptive,2.3626993948982635,rate_burst-085,2,HTTP 429,pending,5.956513116492378
+adaptive,2.3695503664584043,rate_burst-126,2,HTTP 429,pending,5.415780787482586
+adaptive,2.3702569557376916,rate_burst-077,2,HTTP 429,pending,5.123169600562687
+adaptive,2.3971897209677526,rate_burst-059,2,HTTP 429,pending,6.210294952064007
+adaptive,2.3999374102266082,rate_burst-175,2,HTTP 429,pending,5.852726920586054
+adaptive,2.4123643926230436,rate_burst-082,2,HTTP 429,pending,6.323736603344684
+adaptive,2.412857882956933,permanent_503-019,3,HTTP 503,pending,6.233204915182479
+adaptive,2.413711856468522,rate_burst-051,2,HTTP 429,pending,6.273250151674678
+adaptive,2.4280220358806823,rate_burst-084,2,HTTP 429,pending,4.495447829086501
+adaptive,2.438574746104455,rate_burst-142,2,HTTP 429,pending,6.211444186370299
+adaptive,2.4403811283148253,rate_burst-043,2,HTTP 429,pending,4.565687565409416
+adaptive,2.4448001260804726,malformed_hint-032,3,HTTP 200,delivered,
+adaptive,2.445938378965693,malformed_hint-005,3,HTTP 200,delivered,
+adaptive,2.4460088463227447,rate_burst-009,2,HTTP 429,pending,4.578533203375072
+adaptive,2.456245485428208,rate_burst-172,2,HTTP 429,pending,4.708744909933455
+adaptive,2.45958427350336,rate_burst-120,2,HTTP 429,pending,4.96669616936628
+adaptive,2.4602374595755223,rate_burst-161,2,HTTP 429,pending,6.058507799079182
+adaptive,2.460244371264093,rate_burst-118,2,HTTP 429,pending,5.855008614756303
+adaptive,2.460328808985795,rate_burst-044,2,HTTP 429,pending,5.930876532902767
+adaptive,2.460533256253131,rate_burst-000,2,HTTP 429,pending,6.106104050798811
+adaptive,2.462689978117297,rate_burst-045,2,HTTP 429,pending,4.906672458810959
+adaptive,2.471073631519452,rate_burst-132,2,HTTP 429,pending,4.846097992892007
+adaptive,2.4734338886595637,rate_burst-111,2,HTTP 429,pending,4.793182840861093
+adaptive,2.4842767813106255,rate_burst-125,2,HTTP 429,pending,5.729082558549359
+adaptive,2.4870354268400634,rate_burst-062,2,HTTP 429,pending,5.987651855730249
+adaptive,2.4912926940835862,rate_burst-069,2,HTTP 429,pending,6.016796119647038
+adaptive,2.4962032594639707,rate_burst-146,2,HTTP 429,pending,5.699754152329918
+adaptive,2.499122750548884,malformed_hint-035,3,HTTP 200,delivered,
+adaptive,2.4992796673781363,rate_burst-048,2,HTTP 429,pending,5.62038963956516
+adaptive,2.502524107161496,rate_burst-064,2,HTTP 429,pending,5.888163412256251
+adaptive,2.5041977582626114,rate_burst-007,2,HTTP 429,pending,5.768479262259415
+adaptive,2.5048594924132965,timeout_after_apply-019,2,HTTP 200 (already applied),delivered,
+adaptive,2.5069769129393364,permanent_503-005,3,HTTP 503,pending,5.617030878049628
+adaptive,2.508988158475354,malformed_hint-031,2,HTTP 503 (invalid header),pending,4.470970245478408
+adaptive,2.5106172558746245,rate_burst-166,2,HTTP 429,pending,5.594377506526434
+adaptive,2.511767025066706,rate_burst-055,2,HTTP 429,pending,6.178557851363399
+adaptive,2.521150461065436,rate_burst-147,2,HTTP 429,pending,6.17291452754086
+adaptive,2.5218596496768004,malformed_hint-028,2,HTTP 503 (invalid header),pending,3.522637368749928
+adaptive,2.525148418244306,rate_burst-004,2,HTTP 429,pending,5.218977200483785
+adaptive,2.525177915192413,malformed_hint-029,2,HTTP 503 (invalid header),pending,3.8945828753619973
+adaptive,2.528506337007906,rate_burst-129,2,HTTP 429,pending,4.56270213662438
+adaptive,2.5290084069830505,rate_burst-002,2,HTTP 429,pending,4.800261915229618
+adaptive,2.5353703058677057,rate_burst-080,2,HTTP 429,pending,5.221181585954688
+adaptive,2.5380092062714086,rate_burst-134,2,HTTP 429,pending,4.615848026793217
+adaptive,2.539202539146279,timeout_after_apply-051,2,HTTP 200 (already applied),delivered,
+adaptive,2.5536882114162878,rate_burst-140,2,HTTP 429,pending,6.200464422837033
+adaptive,2.5552292103478704,rate_burst-018,2,HTTP 429,pending,5.297310168787837
+adaptive,2.5603762274934345,timeout_after_apply-018,2,HTTP 200 (already applied),delivered,
+adaptive,2.561038995922947,rate_burst-023,2,HTTP 429,pending,6.27769745191568
+adaptive,2.564131142078659,timeout_after_apply-043,2,HTTP 200 (already applied),delivered,
+adaptive,2.5700833932101443,rate_burst-148,2,HTTP 429,pending,6.177539938222086
+adaptive,2.5743197628452466,malformed_hint-018,2,HTTP 503 (invalid header),pending,4.2662746983348185
+adaptive,2.577175052145745,rate_burst-101,2,HTTP 429,pending,4.910072226791557
+adaptive,2.5780482369997806,timeout_after_apply-058,2,HTTP 200 (already applied),delivered,
+adaptive,2.5783697769623446,rate_burst-121,2,HTTP 429,pending,5.498283264189088
+adaptive,2.583128477505736,rate_burst-088,2,HTTP 429,pending,6.191389651975876
+adaptive,2.5835610239774907,rate_burst-162,2,HTTP 429,pending,5.1786229921627465
+adaptive,2.5872420239368825,malformed_hint-014,2,HTTP 503 (invalid header),pending,3.9653518988713867
+adaptive,2.590100379191516,permanent_503-023,2,HTTP 503,pending,4.465455766002696
+adaptive,2.5910177691719287,timeout_after_apply-045,2,HTTP 200 (already applied),delivered,
+adaptive,2.5926822692864944,malformed_hint-033,2,HTTP 503 (invalid header),pending,3.800245881025516
+adaptive,2.5934210115059355,rate_burst-020,2,HTTP 429,pending,4.961766492373151
+adaptive,2.60468541460923,rate_burst-037,2,HTTP 429,pending,4.8443104570646485
+adaptive,2.6080768480349033,rate_burst-013,2,HTTP 429,pending,5.975454590973738
+adaptive,2.6101950554604554,rate_burst-086,2,HTTP 429,pending,5.050856954352552
+adaptive,2.6108826855865575,malformed_hint-038,3,HTTP 503 (invalid header),pending,5.636669494968229
+adaptive,2.6145933764093976,timeout_after_apply-042,2,HTTP 200 (already applied),delivered,
+adaptive,2.615560125965178,rate_burst-075,2,HTTP 429,pending,6.154107981878516
+adaptive,2.616546951367474,permanent_503-020,2,HTTP 503,pending,4.316859178135603
+adaptive,2.621245561709886,rate_burst-041,2,HTTP 429,pending,4.883913571421591
+adaptive,2.6251744130010373,rate_burst-135,2,HTTP 429,pending,5.338529168830636
+adaptive,2.6262424834797855,rate_burst-010,2,HTTP 429,pending,4.673507778854335
+adaptive,2.6270525943922607,malformed_hint-022,2,HTTP 503 (invalid header),pending,4.22534748213734
+adaptive,2.639834458080998,rate_burst-136,2,HTTP 429,pending,6.586055723600541
+adaptive,2.6401475002572727,malformed_hint-003,2,HTTP 503 (invalid header),pending,4.071319247663681
+adaptive,2.6404037752078793,malformed_hint-015,2,HTTP 503 (invalid header),pending,3.9714435152729837
+adaptive,2.6433048514289683,rate_burst-106,2,HTTP 429,pending,6.209228932581418
+adaptive,2.6448399287450517,rate_burst-099,2,HTTP 429,pending,5.105702146635254
+adaptive,2.645593232233344,rate_burst-128,2,HTTP 429,pending,6.18722739205888
+adaptive,2.6476097255904985,timeout_after_apply-002,2,HTTP 200 (already applied),delivered,
+adaptive,2.6487065783996773,permanent_503-002,3,HTTP 503,pending,5.472538816311651
+adaptive,2.649403026456457,rate_burst-152,2,HTTP 429,pending,5.644899536249824
+adaptive,2.653320079883251,timeout_after_apply-054,2,HTTP 200 (already applied),delivered,
+adaptive,2.6548827976369527,timeout_after_apply-016,2,HTTP 200 (already applied),delivered,
+adaptive,2.664466240870857,timeout_after_apply-001,2,HTTP 200 (already applied),delivered,
+adaptive,2.676376111162285,permanent_503-018,3,HTTP 503,pending,6.4206772891793475
+adaptive,2.678357120420549,rate_burst-157,2,HTTP 429,pending,5.528340041594675
+adaptive,2.6808347655537923,rate_burst-122,2,HTTP 429,pending,5.86439898234638
+adaptive,2.6809503566234554,timeout_after_apply-027,2,HTTP 200 (already applied),delivered,
+adaptive,2.688879935614379,permanent_503-004,2,HTTP 503,pending,3.7268236238451014
+adaptive,2.6959216486940685,rate_burst-057,2,HTTP 429,pending,5.1214568400217875
+adaptive,2.698196530521854,timeout_after_apply-023,2,HTTP 200 (already applied),delivered,
+adaptive,2.6996845900803166,permanent_503-001,2,HTTP 503,pending,4.66571705120745
+adaptive,2.7020626624712767,permanent_503-010,3,HTTP 503,pending,5.9139932386706136
+adaptive,2.7050631443384052,malformed_hint-023,2,HTTP 503 (invalid header),pending,3.709547283987206
+adaptive,2.7068915514802785,rate_burst-076,2,HTTP 429,pending,4.798448738250482
+adaptive,2.7075222980172047,rate_burst-170,2,HTTP 429,pending,5.980608456697283
+adaptive,2.711033115321989,rate_burst-159,2,HTTP 429,pending,5.865271628623186
+adaptive,2.7116074955054854,permanent_503-006,2,HTTP 503,pending,4.174204558339704
+adaptive,2.7148433475673777,rate_burst-068,2,HTTP 429,pending,5.4810741422683
+adaptive,2.7240658913354814,malformed_hint-021,2,HTTP 503 (invalid header),pending,4.65211400447345
+adaptive,2.728349635089163,rate_burst-052,2,HTTP 429,pending,5.480785114347593
+adaptive,2.729430434449619,malformed_hint-011,2,HTTP 503 (invalid header),pending,4.371611307573155
+adaptive,2.7302215167184762,rate_burst-133,2,HTTP 429,pending,4.974993040333571
+adaptive,2.7306105941242267,rate_burst-108,2,HTTP 429,pending,5.586727560735349
+adaptive,2.7317719175017334,rate_burst-155,2,HTTP 429,pending,5.507503659842531
+adaptive,2.7460495095180097,rate_burst-011,2,HTTP 429,pending,5.043126047471144
+adaptive,2.747962663302441,rate_burst-006,2,HTTP 429,pending,5.187812997681293
+adaptive,2.752226975144599,permanent_503-021,2,HTTP 503,pending,4.000897578760188
+adaptive,2.7539496090365025,rate_burst-036,2,HTTP 429,pending,5.86870318938992
+adaptive,2.7543903579366864,rate_burst-178,2,HTTP 429,pending,5.574010990106439
+adaptive,2.760700243230356,malformed_hint-036,2,HTTP 503 (invalid header),pending,4.291479349555877
+adaptive,2.76081409738552,rate_burst-095,2,HTTP 429,pending,5.659813161261553
+adaptive,2.7614817415958983,rate_burst-017,2,HTTP 429,pending,5.276845336516336
+adaptive,2.7620646320802664,rate_burst-074,2,HTTP 429,pending,5.647502084247064
+adaptive,2.76407595908995,timeout_after_apply-033,2,HTTP 200 (already applied),delivered,
+adaptive,2.768273735500737,rate_burst-123,2,HTTP 429,pending,6.121765243458826
+adaptive,2.772790695165341,rate_burst-104,2,HTTP 429,pending,6.049900004899399
+adaptive,2.775621068387438,rate_burst-150,2,HTTP 429,pending,6.285198658166198
+adaptive,2.7762721915642565,rate_burst-047,2,HTTP 429,pending,5.4837873176179555
+adaptive,2.780574128515893,rate_burst-167,2,HTTP 429,pending,6.769478401158571
+adaptive,2.790137094528155,rate_burst-056,2,HTTP 429,pending,5.627155607633265
+adaptive,2.7915122888555697,rate_burst-065,2,HTTP 429,pending,5.529282108724088
+adaptive,2.793954460222916,rate_burst-071,2,HTTP 429,pending,5.160835775356627
+adaptive,2.795641321064226,rate_burst-031,2,HTTP 429,pending,5.592815342142115
+adaptive,2.7992283855567104,rate_burst-176,2,HTTP 429,pending,5.213501904075567
+adaptive,2.8008526311803315,rate_burst-040,2,HTTP 429,pending,6.2335440851456845
+adaptive,2.803340365207517,malformed_hint-010,2,HTTP 503 (invalid header),pending,4.492999002766485
+adaptive,2.8102731748265875,timeout_after_apply-025,2,HTTP 200 (already applied),delivered,
+adaptive,2.8231641151207354,rate_burst-127,2,HTTP 429,pending,6.0904975456086365
+adaptive,2.8347701221112285,malformed_hint-009,2,HTTP 503 (invalid header),pending,4.410442109322647
+adaptive,2.8355745778481687,timeout_after_apply-003,2,HTTP 200 (already applied),delivered,
+adaptive,2.8371932639178605,rate_burst-163,2,HTTP 429,pending,4.842587283168911
+adaptive,2.840677800301952,malformed_hint-037,3,HTTP 503 (invalid header),pending,5.177655880598963
+adaptive,2.847377528131987,permanent_503-016,3,HTTP 503,pending,6.071975865171644
+adaptive,2.8552172128355178,rate_burst-061,2,HTTP 429,pending,5.974691169965079
+adaptive,2.8561263331203897,timeout_after_apply-059,2,HTTP 200 (already applied),delivered,
+adaptive,2.8568501417452854,rate_burst-105,2,HTTP 429,pending,5.620833656908087
+adaptive,2.861612836092946,timeout_after_apply-007,2,HTTP 200 (already applied),delivered,
+adaptive,2.8847097327259252,permanent_503-015,2,HTTP 503,pending,4.024768233949347
+adaptive,2.892841668913567,rate_burst-035,2,HTTP 429,pending,6.007777796709028
+adaptive,2.894835945462077,rate_burst-016,2,HTTP 429,pending,6.755496683788199
+adaptive,2.8978851657657145,rate_burst-107,2,HTTP 429,pending,5.466206849594014
+adaptive,2.9006917794039735,permanent_503-003,2,HTTP 503,pending,4.300775157520256
+adaptive,2.9055979259897917,permanent_503-012,3,HTTP 503,pending,4.925552908052314
+adaptive,2.9084414636016396,rate_burst-024,2,HTTP 429,pending,6.225271037005721
+adaptive,2.9143785400680904,permanent_503-014,3,HTTP 503,pending,6.0166720715758615
+adaptive,2.9166562946964345,timeout_after_apply-000,2,HTTP 200 (already applied),delivered,
+adaptive,2.916767261354389,timeout_after_apply-056,2,HTTP 200 (already applied),delivered,
+adaptive,2.9170058215467822,timeout_after_apply-013,2,HTTP 200 (already applied),delivered,
+adaptive,2.9295068432225038,rate_burst-078,2,HTTP 429,pending,6.536409460406453
+adaptive,2.9307490899281876,rate_burst-093,2,HTTP 429,pending,5.041159475382159
+adaptive,2.935471332308777,rate_burst-131,2,HTTP 429,pending,5.837948442461041
+adaptive,2.93583669195511,rate_burst-114,2,HTTP 429,pending,6.485691061917397
+adaptive,2.938948678615969,timeout_after_apply-039,2,HTTP 200 (already applied),delivered,
+adaptive,2.9457065257053694,rate_burst-089,2,HTTP 429,pending,6.509971357059932
+adaptive,2.945873607267547,rate_burst-025,2,HTTP 429,pending,5.99977858229333
+adaptive,2.9502826599317338,rate_burst-143,2,HTTP 429,pending,5.995207456601445
+adaptive,2.953332035934939,rate_burst-119,2,HTTP 429,pending,6.40014947729861
+adaptive,2.971620719346535,timeout_after_apply-022,2,HTTP 200 (already applied),delivered,
+adaptive,2.97304328741532,rate_burst-066,2,HTTP 429,pending,5.894381706244807
+adaptive,2.9742105087491115,rate_burst-060,2,HTTP 429,pending,6.746137790564879
+adaptive,2.9743023788348064,malformed_hint-002,3,HTTP 503 (invalid header),pending,5.736135175921037
+adaptive,2.9747867722297783,malformed_hint-013,2,HTTP 503 (invalid header),pending,3.9856782305422653
+adaptive,2.9788105817218207,rate_burst-050,2,HTTP 429,pending,5.190125808849783
+adaptive,2.9870757832385677,rate_burst-019,2,HTTP 429,pending,5.635925072838958
+adaptive,2.9889074608496533,rate_burst-032,2,HTTP 429,pending,5.408121759920905
+adaptive,2.994402212064668,rate_burst-070,2,HTTP 429,pending,5.019089928042676
+adaptive,2.9966067969249197,rate_burst-173,2,HTTP 429,pending,6.861080225004766
+adaptive,3.0623248876235953,malformed_hint-000,3,HTTP 200,delivered,
+adaptive,3.080624507198432,permanent_503-007,3,HTTP 503,pending,5.569250307108402
+adaptive,3.10279183150325,malformed_hint-027,3,HTTP 200,delivered,
+adaptive,3.2518486142114806,malformed_hint-001,3,HTTP 200,delivered,
+adaptive,3.257157907792926,permanent_503-008,3,HTTP 503,pending,5.602487462951246
+adaptive,3.257596608818922,malformed_hint-034,3,HTTP 200,delivered,
+adaptive,3.3479590849275676,malformed_hint-025,3,HTTP 200,delivered,
+adaptive,3.3487528437405434,malformed_hint-012,3,HTTP 200,delivered,
+adaptive,3.522637368749928,malformed_hint-028,3,HTTP 503 (invalid header),pending,6.406231664733466
+adaptive,3.6901092791619043,malformed_hint-024,3,HTTP 200,delivered,
+adaptive,3.6923334751275028,malformed_hint-004,3,HTTP 200,delivered,
+adaptive,3.709547283987206,malformed_hint-023,3,HTTP 503 (invalid header),pending,5.972969172234656
+adaptive,3.7268236238451014,permanent_503-004,3,HTTP 503,pending,7.306921510634394
+adaptive,3.74812558532042,permanent_503-022,3,HTTP 503,pending,7.175613314565839
+adaptive,3.800245881025516,malformed_hint-033,3,HTTP 503 (invalid header),pending,6.061248030494529
+adaptive,3.860791040057027,malformed_hint-020,4,HTTP 200,delivered,
+adaptive,3.8945828753619973,malformed_hint-029,3,HTTP 503 (invalid header),pending,7.554691526398965
+adaptive,3.9123719236943924,malformed_hint-008,3,HTTP 200,delivered,
+adaptive,3.9653518988713867,malformed_hint-014,3,HTTP 503 (invalid header),pending,6.369712679645577
+adaptive,3.9714435152729837,malformed_hint-015,3,HTTP 503 (invalid header),pending,6.077204320499912
+adaptive,3.9856782305422653,malformed_hint-013,3,HTTP 503 (invalid header),pending,6.809554613733649
+adaptive,4.000897578760188,permanent_503-021,3,HTTP 503,pending,6.35821443917664
+adaptive,4.024768233949347,permanent_503-015,3,HTTP 503,pending,7.8896104805234835
+adaptive,4.05503293125911,rate_burst-090,3,HTTP 200,delivered,
+adaptive,4.071319247663681,malformed_hint-003,3,HTTP 200,delivered,
+adaptive,4.16544384202027,rate_burst-096,3,HTTP 200,delivered,
+adaptive,4.174204558339704,permanent_503-006,3,HTTP 503,pending,6.590694781230575
+adaptive,4.22534748213734,malformed_hint-022,3,HTTP 200,delivered,
+adaptive,4.2662746983348185,malformed_hint-018,3,HTTP 200,delivered,
+adaptive,4.279790800157306,rate_burst-116,3,HTTP 200,delivered,
+adaptive,4.291479349555877,malformed_hint-036,3,HTTP 200,delivered,
+adaptive,4.300775157520256,permanent_503-003,3,HTTP 503,pending,7.533796570463914
+adaptive,4.316859178135603,permanent_503-020,3,HTTP 503,pending,7.054293377453181
+adaptive,4.3506132984588834,rate_burst-141,3,HTTP 200,delivered,
+adaptive,4.368788001661376,rate_burst-151,3,HTTP 200,delivered,
+adaptive,4.371299033999518,permanent_503-009,4,HTTP 503,dead,
+adaptive,4.371611307573155,malformed_hint-011,3,HTTP 200,delivered,
+adaptive,4.381542445600193,rate_burst-027,3,HTTP 200,delivered,
+adaptive,4.410442109322647,malformed_hint-009,3,HTTP 200,delivered,
+adaptive,4.412056968952415,rate_burst-124,3,HTTP 200,delivered,
+adaptive,4.465455766002696,permanent_503-023,3,HTTP 503,pending,7.53641825517771
+adaptive,4.470970245478408,malformed_hint-031,3,HTTP 200,delivered,
+adaptive,4.476788962175764,rate_burst-174,3,HTTP 200,delivered,
+adaptive,4.492999002766485,malformed_hint-010,3,HTTP 200,delivered,
+adaptive,4.495447829086501,rate_burst-084,3,HTTP 200,delivered,
+adaptive,4.510098284889568,rate_burst-158,3,HTTP 200,delivered,
+adaptive,4.56270213662438,rate_burst-129,3,HTTP 429,pending,6.697978368367899
+adaptive,4.565687565409416,rate_burst-043,3,HTTP 429,pending,7.2435103362197975
+adaptive,4.5659033296759555,rate_burst-171,3,HTTP 429,pending,7.319555377234503
+adaptive,4.578533203375072,rate_burst-009,3,HTTP 429,pending,8.114732154582423
+adaptive,4.615848026793217,rate_burst-134,3,HTTP 429,pending,7.954960675612677
+adaptive,4.636699636939245,malformed_hint-007,4,HTTP 200,delivered,
+adaptive,4.65211400447345,malformed_hint-021,3,HTTP 200,delivered,
+adaptive,4.66571705120745,permanent_503-001,3,HTTP 503,pending,8.282597548993277
+adaptive,4.673507778854335,rate_burst-010,3,HTTP 429,pending,7.712197731691393
+adaptive,4.696629781683512,rate_burst-139,3,HTTP 429,pending,7.6809563281342665
+adaptive,4.708744909933455,rate_burst-172,3,HTTP 429,pending,8.211547234766867
+adaptive,4.724530491243667,permanent_503-017,4,HTTP 503,dead,
+adaptive,4.733549899478713,rate_burst-145,3,HTTP 429,pending,8.163877150552452
+adaptive,4.7445133233233125,rate_burst-039,3,HTTP 429,pending,7.890138121385206
+adaptive,4.793182840861093,rate_burst-111,3,HTTP 429,pending,7.150402841643503
+adaptive,4.798448738250482,rate_burst-076,3,HTTP 429,pending,6.810124395422728
+adaptive,4.798495581530073,permanent_503-013,4,HTTP 503,dead,
+adaptive,4.800261915229618,rate_burst-002,3,HTTP 429,pending,8.16860756834049
+adaptive,4.842587283168911,rate_burst-163,3,HTTP 429,pending,7.553503717231377
+adaptive,4.8443104570646485,rate_burst-037,3,HTTP 429,pending,8.697339942312688
+adaptive,4.846097992892007,rate_burst-132,3,HTTP 429,pending,7.645674378817169
+adaptive,4.870542797100212,rate_burst-144,3,HTTP 429,pending,8.024262081982243
+adaptive,4.883635427047121,malformed_hint-030,4,HTTP 200,delivered,
+adaptive,4.883913571421591,rate_burst-041,3,HTTP 429,pending,8.484742510475046
+adaptive,4.906672458810959,rate_burst-045,3,HTTP 429,pending,7.223946279154308
+adaptive,4.910072226791557,rate_burst-101,3,HTTP 429,pending,7.302878199997112
+adaptive,4.9161836464872595,rate_burst-083,3,HTTP 429,pending,7.0534169383035525
+adaptive,4.925552908052314,permanent_503-012,4,HTTP 503,dead,
+adaptive,4.932235583231041,rate_burst-046,3,HTTP 429,pending,8.533077152764157
+adaptive,4.945002671070122,rate_burst-115,3,HTTP 429,pending,7.982837835802807
+adaptive,4.95278927618952,rate_burst-053,3,HTTP 429,pending,7.129936619727266
+adaptive,4.958801458523942,malformed_hint-019,4,HTTP 200,delivered,
+adaptive,4.961766492373151,rate_burst-020,3,HTTP 429,pending,7.244993230323801
+adaptive,4.96669616936628,rate_burst-120,3,HTTP 429,pending,6.986216485490042
+adaptive,4.974993040333571,rate_burst-133,3,HTTP 429,pending,7.961663882394289
+adaptive,5.019089928042676,rate_burst-070,3,HTTP 200,delivered,
+adaptive,5.041159475382159,rate_burst-093,3,HTTP 200,delivered,
+adaptive,5.043126047471144,rate_burst-011,3,HTTP 200,delivered,
+adaptive,5.050856954352552,rate_burst-086,3,HTTP 200,delivered,
+adaptive,5.051911575273783,rate_burst-138,3,HTTP 200,delivered,
+adaptive,5.0537774357488825,permanent_503-000,4,HTTP 503,dead,
+adaptive,5.105702146635254,rate_burst-099,3,HTTP 200,delivered,
+adaptive,5.1214568400217875,rate_burst-057,3,HTTP 200,delivered,
+adaptive,5.123169600562687,rate_burst-077,3,HTTP 200,delivered,
+adaptive,5.160835775356627,rate_burst-071,3,HTTP 200,delivered,
+adaptive,5.172288680890821,rate_burst-012,3,HTTP 200,delivered,
+adaptive,5.177655880598963,malformed_hint-037,4,HTTP 200,delivered,
+adaptive,5.1786229921627465,rate_burst-162,3,HTTP 429,pending,7.370009934897023
+adaptive,5.187812997681293,rate_burst-006,3,HTTP 429,pending,8.01693088053272
+adaptive,5.190125808849783,rate_burst-050,3,HTTP 429,pending,8.08809327603357
+adaptive,5.213501904075567,rate_burst-176,3,HTTP 429,pending,8.932652745415915
+adaptive,5.216834436969347,rate_burst-033,3,HTTP 429,pending,8.219027160663682
+adaptive,5.218977200483785,rate_burst-004,3,HTTP 429,pending,8.357546082197944
+adaptive,5.221181585954688,rate_burst-080,3,HTTP 429,pending,7.356827415022181
+adaptive,5.258409645124679,rate_burst-153,3,HTTP 429,pending,8.483486347300172
+adaptive,5.276845336516336,rate_burst-017,3,HTTP 429,pending,7.452499448731967
+adaptive,5.297310168787837,rate_burst-018,3,HTTP 429,pending,7.452177603101807
+adaptive,5.311259217005874,rate_burst-021,3,HTTP 429,pending,8.468530954168665
+adaptive,5.338529168830636,rate_burst-135,3,HTTP 429,pending,7.91556106809379
+adaptive,5.340959342303105,rate_burst-049,3,HTTP 429,pending,8.850507456409908
+adaptive,5.376827743937384,rate_burst-063,3,HTTP 429,pending,8.130290212229221
+adaptive,5.389528739415374,rate_burst-081,3,HTTP 429,pending,8.885268713273547
+adaptive,5.408121759920905,rate_burst-032,3,HTTP 429,pending,8.099937041019272
+adaptive,5.410384676208716,rate_burst-156,3,HTTP 429,pending,8.602166069379145
+adaptive,5.415780787482586,rate_burst-126,3,HTTP 429,pending,8.804089471844652
+adaptive,5.4166597377153405,rate_burst-054,3,HTTP 429,pending,8.131498539385126
+adaptive,5.420306786728289,rate_burst-109,3,HTTP 429,pending,8.7992849566557
+adaptive,5.457556601567312,rate_burst-001,3,HTTP 429,pending,8.566653919428957
+adaptive,5.466206849594014,rate_burst-107,3,HTTP 429,pending,7.469601711713754
+adaptive,5.472538816311651,permanent_503-002,4,HTTP 503,dead,
+adaptive,5.480785114347593,rate_burst-052,3,HTTP 429,pending,9.190229829414115
+adaptive,5.4810741422683,rate_burst-068,3,HTTP 429,pending,8.04352916811263
+adaptive,5.4837873176179555,rate_burst-047,3,HTTP 429,pending,8.034788780541513
+adaptive,5.498283264189088,rate_burst-121,3,HTTP 429,pending,7.704314925094707
+adaptive,5.507503659842531,rate_burst-155,3,HTTP 429,pending,9.364620828078925
+adaptive,5.516573090422453,rate_burst-042,3,HTTP 429,pending,7.786132073057077
+adaptive,5.522169025868456,rate_burst-169,3,HTTP 429,pending,7.696591176223194
+adaptive,5.5248852840609715,rate_burst-102,3,HTTP 429,pending,7.541364836732228
+adaptive,5.528340041594675,rate_burst-157,3,HTTP 429,pending,7.824425316354707
+adaptive,5.529282108724088,rate_burst-065,3,HTTP 429,pending,8.361281405496186
+adaptive,5.53294184351405,rate_burst-154,3,HTTP 429,pending,8.474174081195432
+adaptive,5.569250307108402,permanent_503-007,4,HTTP 503,dead,
+adaptive,5.574010990106439,rate_burst-178,3,HTTP 429,pending,7.755331646300323
+adaptive,5.581791423725306,permanent_503-011,4,HTTP 503,dead,
+adaptive,5.586727560735349,rate_burst-108,3,HTTP 429,pending,9.079037665416235
+adaptive,5.592815342142115,rate_burst-031,3,HTTP 429,pending,7.666979918949703
+adaptive,5.594377506526434,rate_burst-166,3,HTTP 429,pending,8.581054037705357
+adaptive,5.602487462951246,permanent_503-008,4,HTTP 503,dead,
+adaptive,5.604242103834816,rate_burst-058,3,HTTP 429,pending,8.169573813839918
+adaptive,5.608705291386208,rate_burst-015,3,HTTP 429,pending,8.815761263092906
+adaptive,5.617030878049628,permanent_503-005,4,HTTP 503,dead,
+adaptive,5.62038963956516,rate_burst-048,3,HTTP 429,pending,8.522193988471166
+adaptive,5.620833656908087,rate_burst-105,3,HTTP 429,pending,7.782909172786476
+adaptive,5.627155607633265,rate_burst-056,3,HTTP 429,pending,8.881611889180249
+adaptive,5.635925072838958,rate_burst-019,3,HTTP 429,pending,8.199427473704677
+adaptive,5.636669494968229,malformed_hint-038,4,HTTP 200,delivered,
+adaptive,5.644899536249824,rate_burst-152,3,HTTP 429,pending,9.397033100025098
+adaptive,5.647502084247064,rate_burst-074,3,HTTP 429,pending,8.760627725616693
+adaptive,5.659813161261553,rate_burst-095,3,HTTP 429,pending,8.110391157722006
+adaptive,5.665222105112068,rate_burst-137,3,HTTP 429,pending,9.258359503466165
+adaptive,5.699754152329918,rate_burst-146,3,HTTP 429,pending,8.923351685156621
+adaptive,5.716476618109944,rate_burst-079,3,HTTP 429,pending,9.0498603433618
+adaptive,5.729082558549359,rate_burst-125,3,HTTP 429,pending,9.414710917712014
+adaptive,5.736135175921037,malformed_hint-002,4,HTTP 200,delivered,
+adaptive,5.745043727102116,permanent_503-024,4,HTTP 503,dead,
+adaptive,5.75348565075409,rate_burst-073,3,HTTP 429,pending,8.213493940567865
+adaptive,5.768479262259415,rate_burst-007,3,HTTP 429,pending,7.920576806961449
+adaptive,5.7727956494779775,rate_burst-097,3,HTTP 429,pending,8.434531933538441
+adaptive,5.837948442461041,rate_burst-131,3,HTTP 429,pending,8.399512424977004
+adaptive,5.852726920586054,rate_burst-175,3,HTTP 429,pending,9.24976923072196
+adaptive,5.855008614756303,rate_burst-118,3,HTTP 429,pending,9.134242385150415
+adaptive,5.860757309269729,rate_burst-160,3,HTTP 429,pending,9.597659126951402
+adaptive,5.861254424385605,malformed_hint-017,4,HTTP 200,delivered,
+adaptive,5.86439898234638,rate_burst-122,3,HTTP 429,pending,8.768551504142103
+adaptive,5.865271628623186,rate_burst-159,3,HTTP 429,pending,9.821242922126052
+adaptive,5.86870318938992,rate_burst-036,3,HTTP 429,pending,9.728044042685122
+adaptive,5.888163412256251,rate_burst-064,3,HTTP 429,pending,9.439840867793656
+adaptive,5.894381706244807,rate_burst-066,3,HTTP 429,pending,9.114393677021827
+adaptive,5.9139932386706136,permanent_503-010,4,HTTP 503,dead,
+adaptive,5.930876532902767,rate_burst-044,3,HTTP 429,pending,8.357226996109283
+adaptive,5.956513116492378,rate_burst-085,3,HTTP 429,pending,8.526738877527393
+adaptive,5.972969172234656,malformed_hint-023,4,HTTP 200,delivered,
+adaptive,5.974691169965079,rate_burst-061,3,HTTP 429,pending,8.605621523441158
+adaptive,5.975454590973738,rate_burst-013,3,HTTP 429,pending,9.135412344262095
+adaptive,5.980608456697283,rate_burst-170,3,HTTP 429,pending,8.584864355403347
+adaptive,5.987651855730249,rate_burst-062,3,HTTP 429,pending,9.014892012666207
+adaptive,5.995207456601445,rate_burst-143,3,HTTP 429,pending,9.344912640668685
+adaptive,5.99977858229333,rate_burst-025,3,HTTP 429,pending,9.850051925167072
+adaptive,6.003349728206277,rate_burst-072,3,HTTP 200,delivered,
+adaptive,6.007777796709028,rate_burst-035,3,HTTP 200,delivered,
+adaptive,6.009713652445042,rate_burst-026,3,HTTP 200,delivered,
+adaptive,6.010707857793938,rate_burst-003,3,HTTP 200,delivered,
+adaptive,6.0150915143950225,rate_burst-149,3,HTTP 200,delivered,
+adaptive,6.0166720715758615,permanent_503-014,4,HTTP 503,dead,
+adaptive,6.016796119647038,rate_burst-069,3,HTTP 200,delivered,
+adaptive,6.025217737208854,rate_burst-179,3,HTTP 200,delivered,
+adaptive,6.049900004899399,rate_burst-104,3,HTTP 200,delivered,
+adaptive,6.058507799079182,rate_burst-161,3,HTTP 200,delivered,
+adaptive,6.061248030494529,malformed_hint-033,4,HTTP 200,delivered,
+adaptive,6.071975865171644,permanent_503-016,4,HTTP 503,dead,
+adaptive,6.077204320499912,malformed_hint-015,4,HTTP 200,delivered,
+adaptive,6.0904975456086365,rate_burst-127,3,HTTP 200,delivered,
+adaptive,6.106104050798811,rate_burst-000,3,HTTP 429,pending,8.853015629282453
+adaptive,6.121765243458826,rate_burst-123,3,HTTP 429,pending,9.74335875749571
+adaptive,6.154107981878516,rate_burst-075,3,HTTP 429,pending,8.207083629714521
+adaptive,6.17291452754086,rate_burst-147,3,HTTP 429,pending,8.612289493569264
+adaptive,6.1765827961093525,rate_burst-014,3,HTTP 429,pending,8.911874179354175
+adaptive,6.177539938222086,rate_burst-148,3,HTTP 429,pending,8.860061483534693
+adaptive,6.178557851363399,rate_burst-055,3,HTTP 429,pending,8.912554827952771
+adaptive,6.18722739205888,rate_burst-128,3,HTTP 429,pending,9.506125248097447
+adaptive,6.188743059426514,rate_burst-103,3,HTTP 429,pending,9.989375340226115
+adaptive,6.191389651975876,rate_burst-088,3,HTTP 429,pending,8.825373851361142
+adaptive,6.1980642150351395,rate_burst-034,3,HTTP 429,pending,9.5906680449767
+adaptive,6.200464422837033,rate_burst-140,3,HTTP 429,pending,8.969389814066702
+adaptive,6.209228932581418,rate_burst-106,3,HTTP 429,pending,8.214366367212252
+adaptive,6.210294952064007,rate_burst-059,3,HTTP 429,pending,10.193315452182464
+adaptive,6.211444186370299,rate_burst-142,3,HTTP 429,pending,9.189123651834336
+adaptive,6.225271037005721,rate_burst-024,3,HTTP 429,pending,9.34667506026607
+adaptive,6.233204915182479,permanent_503-019,4,HTTP 503,dead,
+adaptive,6.2335440851456845,rate_burst-040,3,HTTP 429,pending,9.598600767109827
+adaptive,6.233710399563432,rate_burst-038,3,HTTP 429,pending,9.795145853162255
+adaptive,6.273250151674678,rate_burst-051,3,HTTP 429,pending,8.372425215736753
+adaptive,6.27769745191568,rate_burst-023,3,HTTP 429,pending,9.788763478660647
+adaptive,6.285198658166198,rate_burst-150,3,HTTP 429,pending,9.574103664757047
+adaptive,6.323736603344684,rate_burst-082,3,HTTP 429,pending,8.529110643215624
+adaptive,6.325216409400925,rate_burst-030,3,HTTP 429,pending,9.492341770601517
+adaptive,6.336859308218911,rate_burst-094,3,HTTP 429,pending,10.206826133261607
+adaptive,6.35821443917664,permanent_503-021,4,HTTP 503,dead,
+adaptive,6.369712679645577,malformed_hint-014,4,HTTP 200,delivered,
+adaptive,6.40014947729861,rate_burst-119,3,HTTP 429,pending,9.522565618739634
+adaptive,6.406231664733466,malformed_hint-028,4,HTTP 200,delivered,
+adaptive,6.4206772891793475,permanent_503-018,4,HTTP 503,dead,
+adaptive,6.485691061917397,rate_burst-114,3,HTTP 429,pending,10.192776532500751
+adaptive,6.509971357059932,rate_burst-089,3,HTTP 429,pending,9.295315031733004
+adaptive,6.536409460406453,rate_burst-078,3,HTTP 429,pending,10.496860492654307
+adaptive,6.586055723600541,rate_burst-136,3,HTTP 429,pending,9.794954741621417
+adaptive,6.590694781230575,permanent_503-006,4,HTTP 503,dead,
+adaptive,6.697978368367899,rate_burst-129,4,HTTP 429,dead,
+adaptive,6.746137790564879,rate_burst-060,3,HTTP 429,pending,10.126365578154795
+adaptive,6.755496683788199,rate_burst-016,3,HTTP 429,pending,9.226490491510367
+adaptive,6.769478401158571,rate_burst-167,3,HTTP 429,pending,9.705447394330937
+adaptive,6.809554613733649,malformed_hint-013,4,HTTP 200,delivered,
+adaptive,6.810124395422728,rate_burst-076,4,HTTP 429,dead,
+adaptive,6.861080225004766,rate_burst-173,3,HTTP 429,pending,9.101168048867201
+adaptive,6.986216485490042,rate_burst-120,4,HTTP 429,dead,
+adaptive,7.0534169383035525,rate_burst-083,4,HTTP 200,delivered,
+adaptive,7.054293377453181,permanent_503-020,4,HTTP 503,dead,
+adaptive,7.129936619727266,rate_burst-053,4,HTTP 200,delivered,
+adaptive,7.150402841643503,rate_burst-111,4,HTTP 200,delivered,
+adaptive,7.175613314565839,permanent_503-022,4,HTTP 503,dead,
+adaptive,7.223946279154308,rate_burst-045,4,HTTP 200,delivered,
+adaptive,7.2435103362197975,rate_burst-043,4,HTTP 200,delivered,
+adaptive,7.244993230323801,rate_burst-020,4,HTTP 200,delivered,
+adaptive,7.302878199997112,rate_burst-101,4,HTTP 200,delivered,
+adaptive,7.306921510634394,permanent_503-004,4,HTTP 503,dead,
+adaptive,7.319555377234503,rate_burst-171,4,HTTP 200,delivered,
+adaptive,7.356827415022181,rate_burst-080,4,HTTP 200,delivered,
+adaptive,7.370009934897023,rate_burst-162,4,HTTP 200,delivered,
+adaptive,7.452177603101807,rate_burst-018,4,HTTP 429,dead,
+adaptive,7.452499448731967,rate_burst-017,4,HTTP 429,dead,
+adaptive,7.469601711713754,rate_burst-107,4,HTTP 429,dead,
+adaptive,7.533796570463914,permanent_503-003,4,HTTP 503,dead,
+adaptive,7.53641825517771,permanent_503-023,4,HTTP 503,dead,
+adaptive,7.541364836732228,rate_burst-102,4,HTTP 429,dead,
+adaptive,7.553503717231377,rate_burst-163,4,HTTP 429,dead,
+adaptive,7.554691526398965,malformed_hint-029,4,HTTP 200,delivered,
+adaptive,7.645674378817169,rate_burst-132,4,HTTP 429,dead,
+adaptive,7.666979918949703,rate_burst-031,4,HTTP 429,dead,
+adaptive,7.6809563281342665,rate_burst-139,4,HTTP 429,dead,
+adaptive,7.696591176223194,rate_burst-169,4,HTTP 429,dead,
+adaptive,7.704314925094707,rate_burst-121,4,HTTP 429,dead,
+adaptive,7.712197731691393,rate_burst-010,4,HTTP 429,dead,
+adaptive,7.755331646300323,rate_burst-178,4,HTTP 429,dead,
+adaptive,7.782909172786476,rate_burst-105,4,HTTP 429,dead,
+adaptive,7.786132073057077,rate_burst-042,4,HTTP 429,dead,
+adaptive,7.824425316354707,rate_burst-157,4,HTTP 429,dead,
+adaptive,7.8896104805234835,permanent_503-015,4,HTTP 503,dead,
+adaptive,7.890138121385206,rate_burst-039,4,HTTP 429,dead,
+adaptive,7.91556106809379,rate_burst-135,4,HTTP 429,dead,
+adaptive,7.920576806961449,rate_burst-007,4,HTTP 429,dead,
+adaptive,7.954960675612677,rate_burst-134,4,HTTP 429,dead,
+adaptive,7.961663882394289,rate_burst-133,4,HTTP 429,dead,
+adaptive,7.982837835802807,rate_burst-115,4,HTTP 429,dead,
+adaptive,8.01693088053272,rate_burst-006,4,HTTP 200,delivered,
+adaptive,8.024262081982243,rate_burst-144,4,HTTP 200,delivered,
+adaptive,8.034788780541513,rate_burst-047,4,HTTP 200,delivered,
+adaptive,8.04352916811263,rate_burst-068,4,HTTP 200,delivered,
+adaptive,8.08809327603357,rate_burst-050,4,HTTP 200,delivered,
+adaptive,8.099937041019272,rate_burst-032,4,HTTP 200,delivered,
+adaptive,8.110391157722006,rate_burst-095,4,HTTP 200,delivered,
+adaptive,8.114732154582423,rate_burst-009,4,HTTP 200,delivered,
+adaptive,8.130290212229221,rate_burst-063,4,HTTP 200,delivered,
+adaptive,8.131498539385126,rate_burst-054,4,HTTP 200,delivered,
+adaptive,8.13413426612856,outage_hint-066,2,HTTP 200,delivered,
+adaptive,8.163877150552452,rate_burst-145,4,HTTP 429,dead,
+adaptive,8.16860756834049,rate_burst-002,4,HTTP 429,dead,
+adaptive,8.169573813839918,rate_burst-058,4,HTTP 429,dead,
+adaptive,8.199427473704677,rate_burst-019,4,HTTP 429,dead,
+adaptive,8.207083629714521,rate_burst-075,4,HTTP 429,dead,
+adaptive,8.211547234766867,rate_burst-172,4,HTTP 429,dead,
+adaptive,8.213493940567865,rate_burst-073,4,HTTP 429,dead,
+adaptive,8.214366367212252,rate_burst-106,4,HTTP 429,dead,
+adaptive,8.219027160663682,rate_burst-033,4,HTTP 429,dead,
+adaptive,8.282597548993277,permanent_503-001,4,HTTP 503,dead,
+adaptive,8.350711675861175,outage_hint-014,2,HTTP 200,delivered,
+adaptive,8.357226996109283,rate_burst-044,4,HTTP 429,dead,
+adaptive,8.357546082197944,rate_burst-004,4,HTTP 429,dead,
+adaptive,8.361281405496186,rate_burst-065,4,HTTP 429,dead,
+adaptive,8.372425215736753,rate_burst-051,4,HTTP 429,dead,
+adaptive,8.399512424977004,rate_burst-131,4,HTTP 429,dead,
+adaptive,8.434531933538441,rate_burst-097,4,HTTP 429,dead,
+adaptive,8.468530954168665,rate_burst-021,4,HTTP 429,dead,
+adaptive,8.474174081195432,rate_burst-154,4,HTTP 429,dead,
+adaptive,8.483486347300172,rate_burst-153,4,HTTP 429,dead,
+adaptive,8.484742510475046,rate_burst-041,4,HTTP 429,dead,
+adaptive,8.522193988471166,rate_burst-048,4,HTTP 429,dead,
+adaptive,8.526738877527393,rate_burst-085,4,HTTP 429,dead,
+adaptive,8.529110643215624,rate_burst-082,4,HTTP 429,dead,
+adaptive,8.533077152764157,rate_burst-046,4,HTTP 429,dead,
+adaptive,8.566653919428957,rate_burst-001,4,HTTP 429,dead,
+adaptive,8.581054037705357,rate_burst-166,4,HTTP 429,dead,
+adaptive,8.584864355403347,rate_burst-170,4,HTTP 429,dead,
+adaptive,8.602166069379145,rate_burst-156,4,HTTP 429,dead,
+adaptive,8.605621523441158,rate_burst-061,4,HTTP 429,dead,
+adaptive,8.608704230155853,outage_hint-067,2,HTTP 200,delivered,
+adaptive,8.612289493569264,rate_burst-147,4,HTTP 429,dead,
+adaptive,8.697339942312688,rate_burst-037,4,HTTP 429,dead,
+adaptive,8.760627725616693,rate_burst-074,4,HTTP 429,dead,
+adaptive,8.768551504142103,rate_burst-122,4,HTTP 429,dead,
+adaptive,8.794545398783184,outage_hint-013,2,HTTP 200,delivered,
+adaptive,8.7992849566557,rate_burst-109,4,HTTP 429,dead,
+adaptive,8.804089471844652,rate_burst-126,4,HTTP 429,dead,
+adaptive,8.815761263092906,rate_burst-015,4,HTTP 429,dead,
+adaptive,8.825373851361142,rate_burst-088,4,HTTP 429,dead,
+adaptive,8.850507456409908,rate_burst-049,4,HTTP 429,dead,
+adaptive,8.853015629282453,rate_burst-000,4,HTTP 429,dead,
+adaptive,8.860061483534693,rate_burst-148,4,HTTP 429,dead,
+adaptive,8.862697985570497,outage_hint-031,2,HTTP 200,delivered,
+adaptive,8.881611889180249,rate_burst-056,4,HTTP 429,dead,
+adaptive,8.885268713273547,rate_burst-081,4,HTTP 429,dead,
+adaptive,8.911874179354175,rate_burst-014,4,HTTP 429,dead,
+adaptive,8.912554827952771,rate_burst-055,4,HTTP 429,dead,
+adaptive,8.923351685156621,rate_burst-146,4,HTTP 429,dead,
+adaptive,8.932652745415915,rate_burst-176,4,HTTP 429,dead,
+adaptive,8.969389814066702,rate_burst-140,4,HTTP 429,dead,
+adaptive,9.014892012666207,rate_burst-062,4,HTTP 200,delivered,
+adaptive,9.0498603433618,rate_burst-079,4,HTTP 200,delivered,
+adaptive,9.079037665416235,rate_burst-108,4,HTTP 200,delivered,
+adaptive,9.09365080814251,outage_hint-083,2,HTTP 200,delivered,
+adaptive,9.100589887713545,outage_hint-027,2,HTTP 200,delivered,
+adaptive,9.101168048867201,rate_burst-173,4,HTTP 200,delivered,
+adaptive,9.114393677021827,rate_burst-066,4,HTTP 200,delivered,
+adaptive,9.134242385150415,rate_burst-118,4,HTTP 200,delivered,
+adaptive,9.135412344262095,rate_burst-013,4,HTTP 200,delivered,
+adaptive,9.189123651834336,rate_burst-142,4,HTTP 200,delivered,
+adaptive,9.190229829414115,rate_burst-052,4,HTTP 200,delivered,
+adaptive,9.226490491510367,rate_burst-016,4,HTTP 200,delivered,
+adaptive,9.24976923072196,rate_burst-175,4,HTTP 429,dead,
+adaptive,9.25341167839498,outage_hint-045,2,HTTP 200,delivered,
+adaptive,9.254540549509434,outage_hint-042,2,HTTP 200,delivered,
+adaptive,9.258359503466165,rate_burst-137,4,HTTP 429,dead,
+adaptive,9.264377336902793,outage_hint-005,2,HTTP 200,delivered,
+adaptive,9.289021952418453,outage_hint-087,2,HTTP 200,delivered,
+adaptive,9.295315031733004,rate_burst-089,4,HTTP 429,dead,
+adaptive,9.32775930769157,outage_hint-077,2,HTTP 200,delivered,
+adaptive,9.344912640668685,rate_burst-143,4,HTTP 429,dead,
+adaptive,9.34667506026607,rate_burst-024,4,HTTP 429,dead,
+adaptive,9.36027370486771,outage_hint-055,2,HTTP 200,delivered,
+adaptive,9.36422377930393,outage_hint-040,2,HTTP 200,delivered,
+adaptive,9.364620828078925,rate_burst-155,4,HTTP 429,dead,
+adaptive,9.391823023821154,outage_hint-062,2,HTTP 200,delivered,
+adaptive,9.397033100025098,rate_burst-152,4,HTTP 429,dead,
+adaptive,9.414710917712014,rate_burst-125,4,HTTP 429,dead,
+adaptive,9.424185835229602,outage_hint-029,2,HTTP 200,delivered,
+adaptive,9.424774593381985,outage_hint-047,2,HTTP 200,delivered,
+adaptive,9.439840867793656,rate_burst-064,4,HTTP 429,dead,
+adaptive,9.492341770601517,rate_burst-030,4,HTTP 429,dead,
+adaptive,9.494967266564869,outage_hint-044,2,HTTP 200,delivered,
+adaptive,9.503583702926681,outage_hint-030,2,HTTP 200,delivered,
+adaptive,9.506125248097447,rate_burst-128,4,HTTP 429,dead,
+adaptive,9.522565618739634,rate_burst-119,4,HTTP 429,dead,
+adaptive,9.528331392005718,outage_hint-034,2,HTTP 200,delivered,
+adaptive,9.553497695271538,outage_hint-097,2,HTTP 200,delivered,
+adaptive,9.574103664757047,rate_burst-150,4,HTTP 429,dead,
+adaptive,9.5906680449767,rate_burst-034,4,HTTP 429,dead,
+adaptive,9.597659126951402,rate_burst-160,4,HTTP 429,dead,
+adaptive,9.598600767109827,rate_burst-040,4,HTTP 429,dead,
+adaptive,9.622340380714949,outage_hint-008,2,HTTP 200,delivered,
+adaptive,9.627690394002077,outage_hint-033,2,HTTP 200,delivered,
+adaptive,9.705447394330937,rate_burst-167,4,HTTP 429,dead,
+adaptive,9.728044042685122,rate_burst-036,4,HTTP 429,dead,
+adaptive,9.731160076848886,outage_hint-025,2,HTTP 200,delivered,
+adaptive,9.74335875749571,rate_burst-123,4,HTTP 429,dead,
+adaptive,9.788763478660647,rate_burst-023,4,HTTP 429,dead,
+adaptive,9.794954741621417,rate_burst-136,4,HTTP 429,dead,
+adaptive,9.795145853162255,rate_burst-038,4,HTTP 429,dead,
+adaptive,9.819681237000708,outage_hint-063,2,HTTP 200,delivered,
+adaptive,9.81987483930428,outage_hint-048,2,HTTP 200,delivered,
+adaptive,9.821242922126052,rate_burst-159,4,HTTP 429,dead,
+adaptive,9.841078984015756,outage_hint-057,2,HTTP 200,delivered,
+adaptive,9.850051925167072,rate_burst-025,4,HTTP 429,dead,
+adaptive,9.936997239322507,outage_hint-023,2,HTTP 200,delivered,
+adaptive,9.97729139369645,outage_hint-094,2,HTTP 200,delivered,
+adaptive,9.977637432707475,outage_hint-043,2,HTTP 200,delivered,
+adaptive,9.989375340226115,rate_burst-103,4,HTTP 429,dead,
+adaptive,10.043356696069734,outage_hint-032,2,HTTP 200,delivered,
+adaptive,10.044015414587253,outage_hint-051,2,HTTP 200,delivered,
+adaptive,10.065643357015526,outage_hint-073,2,HTTP 200,delivered,
+adaptive,10.126365578154795,rate_burst-060,4,HTTP 200,delivered,
+adaptive,10.16875758921457,outage_hint-082,2,HTTP 200,delivered,
+adaptive,10.192776532500751,rate_burst-114,4,HTTP 200,delivered,
+adaptive,10.193315452182464,rate_burst-059,4,HTTP 200,delivered,
+adaptive,10.198668061141534,outage_hint-056,2,HTTP 200,delivered,
+adaptive,10.206826133261607,rate_burst-094,4,HTTP 200,delivered,
+adaptive,10.269938411161187,outage_hint-037,2,HTTP 200,delivered,
+adaptive,10.29601024298879,outage_hint-041,2,HTTP 200,delivered,
+adaptive,10.299668781077376,outage_hint-071,2,HTTP 200,delivered,
+adaptive,10.375457538962099,outage_hint-074,2,HTTP 200,delivered,
+adaptive,10.387091152830934,outage_hint-038,2,HTTP 200,delivered,
+adaptive,10.465413232853331,outage_hint-091,2,HTTP 200,delivered,
+adaptive,10.496860492654307,rate_burst-078,4,HTTP 200,delivered,
+adaptive,10.561159539923715,outage_hint-046,2,HTTP 200,delivered,
+adaptive,10.575769552373547,outage_hint-012,2,HTTP 200,delivered,
+adaptive,10.582940708625665,outage_hint-060,2,HTTP 200,delivered,
+adaptive,10.642857596661129,outage_hint-086,2,HTTP 200,delivered,
+adaptive,10.679995706956067,outage_hint-018,2,HTTP 200,delivered,
+adaptive,10.682684998437972,outage_hint-026,2,HTTP 200,delivered,
+adaptive,10.700115441379767,outage_hint-000,2,HTTP 200,delivered,
+adaptive,10.786343495388458,outage_hint-076,2,HTTP 200,delivered,
+adaptive,10.799432929857607,outage_hint-011,2,HTTP 200,delivered,
+adaptive,10.870662145587627,outage_hint-035,2,HTTP 200,delivered,
+adaptive,10.895926152640218,outage_hint-058,2,HTTP 200,delivered,
+adaptive,10.906764257365387,outage_hint-072,2,HTTP 200,delivered,
+adaptive,10.91156945110983,outage_hint-039,2,HTTP 200,delivered,
+adaptive,11.007113053440259,outage_hint-021,2,HTTP 200,delivered,
+adaptive,11.025892775933093,outage_hint-004,2,HTTP 200,delivered,
+adaptive,11.040477577551966,outage_hint-090,2,HTTP 200,delivered,
+adaptive,11.103285476747397,outage_hint-003,2,HTTP 200,delivered,
+adaptive,11.109095764999717,outage_hint-092,2,HTTP 200,delivered,
+adaptive,11.194915249040852,outage_hint-080,2,HTTP 200,delivered,
+adaptive,11.254991565912984,outage_hint-009,2,HTTP 200,delivered,
+adaptive,11.44749623955522,outage_hint-081,2,HTTP 200,delivered,
+adaptive,11.463952888889853,outage_hint-036,2,HTTP 200,delivered,
+adaptive,11.475675533526013,outage_hint-050,2,HTTP 200,delivered,
+adaptive,11.605341727660717,outage_hint-089,2,HTTP 200,delivered,
+adaptive,11.607067713639228,outage_hint-059,2,HTTP 200,delivered,
+adaptive,11.661937878499725,outage_hint-049,2,HTTP 200,delivered,
+adaptive,11.680167438928942,outage_hint-010,2,HTTP 200,delivered,
+adaptive,11.830635256961873,outage_hint-020,2,HTTP 200,delivered,
+adaptive,11.838550525641354,outage_hint-079,2,HTTP 200,delivered,
+adaptive,11.886766823721503,outage_hint-024,2,HTTP 200,delivered,
+adaptive,12.034483006139185,outage_hint-069,2,HTTP 200,delivered,
+adaptive,12.040606801332723,outage_hint-096,2,HTTP 200,delivered,
+adaptive,12.145852326472898,outage_hint-022,2,HTTP 200,delivered,
+adaptive,12.219438415615627,outage_hint-085,2,HTTP 200,delivered,
+adaptive,12.244250847811784,outage_hint-084,2,HTTP 200,delivered,
+adaptive,12.315840137924347,outage_hint-095,2,HTTP 200,delivered,
+adaptive,12.39367481509081,outage_hint-015,2,HTTP 200,delivered,
+adaptive,12.424907118630994,outage_hint-099,2,HTTP 200,delivered,
+adaptive,12.443819496847649,outage_hint-065,2,HTTP 200,delivered,
+adaptive,12.72356694970739,outage_hint-016,2,HTTP 200,delivered,
+adaptive,12.884824378755935,outage_hint-002,2,HTTP 200,delivered,
+adaptive,12.902940872475721,outage_hint-028,2,HTTP 200,delivered,
+adaptive,13.111663301596138,outage_hint-061,2,HTTP 200,delivered,
+adaptive,13.264145438086894,outage_hint-017,2,HTTP 200,delivered,
+adaptive,13.443721825066604,outage_hint-052,2,HTTP 200,delivered,
+adaptive,13.446548158645045,outage_hint-001,2,HTTP 200,delivered,
+adaptive,13.625067523988426,outage_hint-070,2,HTTP 200,delivered,
+adaptive,13.696824875087565,outage_hint-098,2,HTTP 200,delivered,
+adaptive,13.827815043473933,outage_hint-088,2,HTTP 200,delivered,
+adaptive,13.921444935018785,outage_hint-007,2,HTTP 200,delivered,
+adaptive,13.947845529439373,outage_hint-075,2,HTTP 200,delivered,
+adaptive,13.997378222804922,outage_hint-019,2,HTTP 200,delivered,
+adaptive,14.201880663615254,outage_hint-053,2,HTTP 200,delivered,
+adaptive,14.228108360090062,outage_hint-006,2,HTTP 200,delivered,
+adaptive,14.269411690842313,outage_hint-068,2,HTTP 200,delivered,
+adaptive,14.401697078083934,outage_hint-093,2,HTTP 200,delivered,
+adaptive,14.42177843921413,outage_hint-064,2,HTTP 200,delivered,
+adaptive,14.502706274535893,outage_hint-078,2,HTTP 200,delivered,
+adaptive,14.53619261442589,outage_hint-054,2,HTTP 200,delivered,

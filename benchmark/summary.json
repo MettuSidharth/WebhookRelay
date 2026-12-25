@@ -1,0 +1,111 @@
+{
+  "seed": 20261223,
+  "source": "seeded synthetic receiver/time; actual SQLite scheduler",
+  "baseline": {
+    "events": 500,
+    "duplicates_ignored": 507,
+    "conflicting_keys_rejected": 46,
+    "durable_restart_completed": true,
+    "delivered": 190,
+    "dead": 310,
+    "recoverable_events": 430,
+    "recoverable_delivery_percent": 44.19,
+    "attempts": 1540,
+    "peak_retries_per_simulated_second": 309,
+    "peak_attempts_per_simulated_second": 363,
+    "receiver_duplicate_actions": 0,
+    "receiver_deduplicated_retries": 60,
+    "p50_delivery_time_s_delivered": 1.0,
+    "p95_delivery_time_s_delivered": 7.0,
+    "scenario": {
+      "healthy": {
+        "delivered": 50,
+        "attempts": 50
+      },
+      "long_retry_hint": {
+        "dead": 15,
+        "attempts": 60
+      },
+      "malformed_hint": {
+        "delivered": 40,
+        "attempts": 120
+      },
+      "outage_hint": {
+        "dead": 100,
+        "attempts": 400
+      },
+      "permanent_400": {
+        "dead": 30,
+        "attempts": 30
+      },
+      "permanent_503": {
+        "dead": 25,
+        "attempts": 100
+      },
+      "rate_burst": {
+        "delivered": 40,
+        "attempts": 660,
+        "dead": 140
+      },
+      "timeout_after_apply": {
+        "delivered": 60,
+        "attempts": 120
+      }
+    }
+  },
+  "adaptive": {
+    "events": 500,
+    "duplicates_ignored": 507,
+    "conflicting_keys_rejected": 46,
+    "durable_restart_completed": true,
+    "delivered": 335,
+    "dead": 165,
+    "recoverable_events": 430,
+    "recoverable_delivery_percent": 77.91,
+    "attempts": 1290,
+    "peak_retries_per_simulated_second": 237,
+    "peak_attempts_per_simulated_second": 342,
+    "receiver_duplicate_actions": 0,
+    "receiver_deduplicated_retries": 60,
+    "p50_delivery_time_s_delivered": 4.406,
+    "p95_delivery_time_s_delivered": 12.202,
+    "scenario": {
+      "healthy": {
+        "delivered": 50,
+        "attempts": 50
+      },
+      "long_retry_hint": {
+        "dead": 15,
+        "attempts": 15
+      },
+      "malformed_hint": {
+        "delivered": 40,
+        "attempts": 135
+      },
+      "outage_hint": {
+        "delivered": 100,
+        "attempts": 200
+      },
+      "permanent_400": {
+        "dead": 30,
+        "attempts": 30
+      },
+      "permanent_503": {
+        "dead": 25,
+        "attempts": 100
+      },
+      "rate_burst": {
+        "delivered": 85,
+        "attempts": 640,
+        "dead": 95
+      },
+      "timeout_after_apply": {
+        "delivered": 60,
+        "attempts": 120
+      }
+    }
+  },
+  "shared_success_count": 173,
+  "shared_success_median_time_baseline_s": 1.0,
+  "shared_success_median_time_adaptive_s": 0.698
+}

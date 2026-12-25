@@ -1,0 +1,5 @@
+{
+  "type": "order.created",
+  "order_id": "DEMO-101",
+  "simulate": "fail_once"
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.snapshot.html
+_github_release/
